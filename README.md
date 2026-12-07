@@ -1,11 +1,13 @@
 # ANCHOR — reference implementation
 
-Released with the IEEE Transactions on Consumer Electronics revision of
+Prepared with the IEEE Transactions on Consumer Electronics revision of
 
 > **ANCHOR: Probe, Classify, Gate — Interface- and Domain-Adaptive
 > Keyframe Control for Video Diffusion**
 
-Repository: <https://github.com/AsakaTigar/anchor-keyframe-control>
+Public repository: <https://github.com/AsakaTigar/anchor-keyframe-control>.
+This revision artifact adds the corrected interior experiment to the public
+baseline checkout. Consult the repository history for the version available online.
 
 This repository contains the controller and its statistics, written to
 be re-implementable from the paper alone:
@@ -34,7 +36,7 @@ pip install -r requirements.txt          # numpy scipy (CPU: probe/statistics)
 pip install -r requirements-gpu.txt      # torch diffusers lpips opencv-python
 ```
 
-## Quickstart (no GPU, ~10 s)
+## Quickstart (CPU)
 
 ```bash
 # 1) probe -> classify on the synthetic adapter
@@ -44,21 +46,24 @@ python scripts/run_probe.py --backbone synthetic --sources 6 --m 16 --T 12
 python scripts/run_guard.py --csv examples/davis_lane_example.csv \
     --candidate candidate --native native --delta-NI 0
 
-# 3) reproduce the DAVIS 10+10 table from a per-run CSV
+# 3) aggregate the DAVIS panel from a per-run CSV
 python scripts/reproduce_table3.py --csv examples/davis_lane_example.csv
 
-# 4) reproduce the SSv2 source-level table from a per-run CSV
+# 4) aggregate the SSv2 panel from a per-run CSV
 python scripts/reproduce_table2.py --csv examples/ssv2_example.csv
 
 # 5) unit tests
 python -m pytest -q tests/
 ```
 
+The SSv2 panel is Table II in the revision. The DAVIS panel cited as Table IV
+in the review is Table III in the revision.
 `examples/*.csv` are **synthetic values with the published shape**
 (10+10 DAVIS sources, 27 SSv2 sources × 2 seeds × 4 arms) so that every
 script runs end-to-end without restricted data. They are clearly not
-the measured numbers; the per-run manifests that produced Tables II–IV
-accompany the paper's artifact package in the same CSV schema.
+the measured numbers. The historical per-run manifests for these tables are
+unavailable in this artifact. The scripts can still be exercised on the example
+CSVs, and the archived interior-keyframe run has separate evidence.
 
 ## Real backbones
 
@@ -78,17 +83,21 @@ interpolant in Eq. (1); bit-exact parity with the authors' original hook
 is not claimed — the released per-step γ vectors and run manifests are
 the reference for the reported numbers.
 
-## End-to-end demo (revision, card R3)
+## Interior-keyframe experiment
 
-`scripts/run_probe.py` plus the guard/evaluation loop were also run as a
-small end-to-end pipeline test on CogVideoX-5B-I2V: 6 DAVIS first-frame
-sources (3 calibration + 3 held-out), one prompt, seed 42, T=30,
-p=24, 49 frames, m=4 probe pairs per calibration source. The run
-script is the same code path used in the paper's revision E2E
-(`run_probe` -> classifier -> candidate -> guard -> held-out eval);
-the per-run JSON records regime, guard bound, held-out deltas, and
-generation timings. Reduced scale is deliberate and disclosed; it
-validates the software path, not a new effectiveness panel.
+The corrected entry point is `scripts/run_interior_e2e.py`. It moves the
+image condition into the interior latent slot before applying schedules.
+The reference baseline is all-on conditioning at that same interior slot.
+The earlier `run_probe.py --backbone cogvideox` example scales the native
+first-frame path and is retained as a legacy software demonstration.
+
+See [the interior-run protocol](docs/INTERIOR_REPRODUCTION.md) for model setup,
+the eight verified DAVIS inputs, the probe/guard/held-out split, and the portable
+entry point. The archived 32-generation experiment returned `Uncertain` and
+abstained to the all-on interior baseline without proposing a candidate. In the
+archived eight-step run, the probe classified `Persistent` and proposed `K=1`.
+The source-level guard vetoed deployment because the one-sided upper bound on
+candidate-minus-native LPIPS was +0.03925, above the prespecified zero margin.
 
 ## Repo layout
 

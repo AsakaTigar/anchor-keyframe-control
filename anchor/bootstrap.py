@@ -34,8 +34,8 @@ def bca_interval(
 ) -> Tuple[float, float, float]:
     """Two-sided BCa interval for the mean of ``x`` (source-level).
 
-    Returns ``(lo, hi, point)``. With fewer than three sources the
-    interval degrades gracefully to the percentile interval.
+    Returns ``(lo, hi, point)``. A single source gives a point interval.
+    For two sources, the jackknife acceleration is set to zero.
     """
     x = np.asarray(x, dtype=float)
     n = len(x)

@@ -1,0 +1,90 @@
+{
+  "environment": {
+    "torch": "2.4.1+cu121",
+    "cuda": "12.1",
+    "diffusers": "0.35.2",
+    "transformers": "4.46.3",
+    "numpy": "1.26.4",
+    "gpu": "Tesla V100-SXM2-32GB"
+  },
+  "condition_site": {
+    "frame_index": 24,
+    "temporal_factor": 4,
+    "latent_slot_zero_based": 6,
+    "latent_frames": 13,
+    "native_reference": "gamma=1 on the relocated interior slot",
+    "null_path": "gamma=0 zero condition channels on the relocated interior slot"
+  },
+  "protocol": {
+    "prompt": "a high quality video of the scene",
+    "seed": 42,
+    "floor_seed": 42,
+    "steps": 30,
+    "frames": 49,
+    "p": 24,
+    "height": 480,
+    "width": 720,
+    "guidance": 6.0,
+    "m": 4,
+    "eps": 0.1,
+    "gamma_center": 0.5,
+    "probe_pair_same_anchor": true,
+    "probe_pair_same_seed": true,
+    "probe_and_guard_sources_disjoint": true,
+    "delta_NI": 0.0,
+    "guard_metric": "LPIPS-Alex at frame p",
+    "heldout_n": 2
+  },
+  "model_config_sha256": {
+    "model_index.json": "dc7e10203a3d10307e19d35026fd8d52b78fe52c0b0d770fe710e17441affd29",
+    "transformer/config.json": "c99b9c27aba51f362f6195652eedb2576fa6cc5b9fceaedc00028a4a1679f1d2",
+    "vae/config.json": "fe8805ed9e30af09fecf04f870a2f11391cea21ddf1446fe22ba220fa4538238",
+    "scheduler/scheduler_config.json": "247ecd6635dae7bf889a7ec69ba951c44d746cb4edef13b9c3b1b16bfeeedba5"
+  },
+  "model_weight_files": [
+    {
+      "path": "text_encoder/model-00001-of-00002.safetensors",
+      "bytes": 4994582224,
+      "sha256": "9162b8ae9152e7a8e3bbebc535c8692783f50aec8cd3bb8ef6a751c432dd6392"
+    },
+    {
+      "path": "text_encoder/model-00002-of-00002.safetensors",
+      "bytes": 4530066360,
+      "sha256": "d3edef29693d52402b1cc7c362f031e052f2e9482ed0c765c6351950434349b0"
+    },
+    {
+      "path": "transformer/diffusion_pytorch_model-00001-of-00003.safetensors",
+      "bytes": 4992465072,
+      "sha256": "f2e3060199c34a0d18892a19d687455f938b0ac3d2ea7d48f37cb4090e141965"
+    },
+    {
+      "path": "transformer/diffusion_pytorch_model-00002-of-00003.safetensors",
+      "bytes": 4985800640,
+      "sha256": "1e8d0c62d366b0d9cc3476d2b21ca54afbecea154d54d923da120b2ec174c7e7"
+    },
+    {
+      "path": "transformer/diffusion_pytorch_model-00003-of-00003.safetensors",
+      "bytes": 1272025856,
+      "sha256": "da91a0051da3f39caf10944b7c9aa66b14ddeffb37a25b087c49fc1692c1a361"
+    },
+    {
+      "path": "vae/diffusion_pytorch_model.safetensors",
+      "bytes": 862388596,
+      "sha256": "a410e48d988c8224cef392b68db0654485cfd41f345f4a3a81d3e6b765bb995e"
+    }
+  ],
+  "input_sha256": {
+    "tier_c_01": "37f031e6a81b530227899632779d97ac6cd9cb441ce89a566e124de00d694fd1",
+    "tier_c_02": "250f0b22924f6ae7e54d06ec2e7592086f78159b6f8bd4a07a8bb4183bd80334",
+    "tier_c_03": "b2ce92c94732ec20007481c8b9470586a0b6b54eac533c0c9fa9ff9150a69474",
+    "tier_c_04": "94700a5fee5441829cb7d6e5a8e067b07848c757bcb5084362be1f3a96e17292",
+    "tier_c_05": "d06ba5bcedbab47d18fe113b4ba0ac940e71274be8488c916cfb3101491a1155",
+    "tier_c_06": "c9401d63fb38466908108a9477fd53882710ef9b174db2923fb9f3db18a50142",
+    "tier_c_07": "843ab691baea388de17f26b7d73fbfe51cd8e8a81900b3c2702c5765d299b3b3",
+    "tier_c_08": "6ffbb498d899a6839caaf458cd6cd05b6c36b8e189f049fb7e2efb41cdf8f8bd"
+  },
+  "code_sha256": {
+    "runner": "59635a50026f60727adce2aca4e56f5c49efc4a5001351b91f5ca699c2463ecd",
+    "interior_contract": "09717ec24ea5be8d5a3ee0a645e41d9908526941c28bcc2fae7f3d5ff943ea53"
+  }
+}

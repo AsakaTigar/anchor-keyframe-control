@@ -1,0 +1,82 @@
+{
+  "tier_c_01": {
+    "size": [
+      854,
+      480
+    ],
+    "pixel_sha256": "565990267e6620a4bfd62f0ac95d2c51927d8dededdc75dfb1bdb71028b8ba66",
+    "png_sha256": "37f031e6a81b530227899632779d97ac6cd9cb441ce89a566e124de00d694fd1",
+    "davis_path": "DAVIS/JPEGImages/480p/blackswan/00000.jpg",
+    "jpeg_sha256": "f134391f3c757dd305e79f1fb3a3e6b0ec441013394f2e620d3cfe6b887a02c4"
+  },
+  "tier_c_02": {
+    "size": [
+      910,
+      480
+    ],
+    "pixel_sha256": "cf9e8470eae62581c4fe92be60c877733e38cb5f0f4b0cc3bd791f8ef8bc0f3d",
+    "png_sha256": "250f0b22924f6ae7e54d06ec2e7592086f78159b6f8bd4a07a8bb4183bd80334",
+    "davis_path": "DAVIS/JPEGImages/480p/bike-packing/00000.jpg",
+    "jpeg_sha256": "7c0227cdfbe16981d0f04f83a6539034711575433141555ce849a00f92f7346f"
+  },
+  "tier_c_03": {
+    "size": [
+      854,
+      480
+    ],
+    "pixel_sha256": "686919be2fbad968ade013971f4eef0000b6da43b507cab2f9e9c75ff66d2344",
+    "png_sha256": "b2ce92c94732ec20007481c8b9470586a0b6b54eac533c0c9fa9ff9150a69474",
+    "davis_path": "DAVIS/JPEGImages/480p/boat/00000.jpg",
+    "jpeg_sha256": "04d9ff813a7600e772a3d26780a08ccdcf4ee069d589de2de4462584502cd4ff"
+  },
+  "tier_c_04": {
+    "size": [
+      854,
+      480
+    ],
+    "pixel_sha256": "e334a355246880cc2b1eed1f00cb3b787b3238fb7430f3d21270a5442d3202d5",
+    "png_sha256": "94700a5fee5441829cb7d6e5a8e067b07848c757bcb5084362be1f3a96e17292",
+    "davis_path": "DAVIS/JPEGImages/480p/bus/00000.jpg",
+    "jpeg_sha256": "aa7ba6a7b5906cbecf19ccb4bc9755a54f8ee6da10eef1418347b869079fb739"
+  },
+  "tier_c_05": {
+    "size": [
+      854,
+      480
+    ],
+    "pixel_sha256": "93f1fbafe16bceb710096542d2beab4dfe7d4c394d251dcf66ee478c75471d58",
+    "png_sha256": "d06ba5bcedbab47d18fe113b4ba0ac940e71274be8488c916cfb3101491a1155",
+    "davis_path": "DAVIS/JPEGImages/480p/camel/00000.jpg",
+    "jpeg_sha256": "caf4f65c214e0b937e047c44af7f39d0aef2b970a3b48134db8920ad3b3e3ec5"
+  },
+  "tier_c_06": {
+    "size": [
+      854,
+      480
+    ],
+    "pixel_sha256": "cc2c3b541c0bf54ca86cce1b824c97356d831624d2268a6c6ec5b0912f2052be",
+    "png_sha256": "c9401d63fb38466908108a9477fd53882710ef9b174db2923fb9f3db18a50142",
+    "davis_path": "DAVIS/JPEGImages/480p/car-roundabout/00000.jpg",
+    "jpeg_sha256": "fee22e5cbf368f7b24d89217ef792cb2d3810dd8654d445009fa672074a9426f"
+  },
+  "tier_c_07": {
+    "size": [
+      854,
+      480
+    ],
+    "pixel_sha256": "1b011655ad208ea1454182f6f817509014fa564ae5eca44230e0a917e3d793a4",
+    "png_sha256": "843ab691baea388de17f26b7d73fbfe51cd8e8a81900b3c2702c5765d299b3b3",
+    "davis_path": "DAVIS/JPEGImages/480p/car-shadow/00000.jpg",
+    "jpeg_sha256": "f9121f3fbdabbba4858e9bbd854faa3068d983f2dc89ff2cac45e65ccd304bdc"
+  },
+  "tier_c_08": {
+    "size": [
+      854,
+      480
+    ],
+    "pixel_sha256": "4b92882c7043c0c89a339d27b466c64d2ae747934905d6fd03ed9baf6840eb58",
+    "png_sha256": "6ffbb498d899a6839caaf458cd6cd05b6c36b8e189f049fb7e2efb41cdf8f8bd",
+    "davis_path": "DAVIS/JPEGImages/480p/cows/00000.jpg",
+    "jpeg_sha256": "a9354bbee4c9eb396c1a86222406e8f279dc755355d13b9bb93b8c95b15e2c4d"
+  }
+}

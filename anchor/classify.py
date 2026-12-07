@@ -1,8 +1,8 @@
 """Stage 2: confidence-aware classification (Wall / Persistent /
 Droppable / Uncertain).
 
-Implements Eq. (3) of the paper. All bounds are one-sided
-source-bootstrap bounds; the noise floor is ``h = 3 * sigma_probe^2``.
+Implements Eq. (3) of the paper using the endpoints of two-sided
+source-bootstrap BCa intervals. The noise floor is ``h = 3 * sigma_probe^2``.
 """
 
 from __future__ import annotations

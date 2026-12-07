@@ -4,7 +4,8 @@ The guard compares a *frozen* candidate schedule against Native-Full on
 independent calibration sources of the deployment domain, averaging
 seeds within each source, and deploys the candidate only if a one-sided
 source-bootstrap upper bound on the mean difference clears the margin
-``delta_NI``. Missing or degenerate calibration abstains (gamma = 1).
+``delta_NI``. The caller falls back to gamma = 1 when the guard rejects,
+including when too few independent calibration sources are available.
 """
 
 from __future__ import annotations
