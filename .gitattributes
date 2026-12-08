@@ -1,0 +1,3 @@
+# These frozen records are hashed byte-for-byte, including line endings.
+docs/ssv2_pair27_design.json -text whitespace=cr-at-eol
+docs/ssv2_pair27_archive_comparison.json -text whitespace=cr-at-eol

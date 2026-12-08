@@ -1,0 +1,209 @@
+{
+  "cohort": "27 new sources in the first SSv2-derived published shard",
+  "source_repository": "zengxianyu/sthv2-frame-pairs",
+  "repository_revision": "2782b98e40258049d4bb7fe3a58d06b0509eb7e4",
+  "archive_sha256": "1fec26b950be7f0a18445ae2818b6601fa5130ed974e71f8f20b81f9562c99dc",
+  "archive_video_count": 3594,
+  "eligible_video_count": 3584,
+  "excluded_sources": [
+    "sthv2_11309",
+    "sthv2_150166",
+    "sthv2_154306",
+    "sthv2_167388",
+    "sthv2_173572",
+    "sthv2_189066",
+    "sthv2_205943",
+    "sthv2_220454",
+    "sthv2_48037",
+    "sthv2_69015"
+  ],
+  "selection_salt": "TCE-3915-SSV2-PAIR27-20261208-v1",
+  "selection": "SHA-256 ordering of eligible source IDs before generation",
+  "sources": [
+    "sthv2_108351",
+    "sthv2_208007",
+    "sthv2_198629",
+    "sthv2_107102",
+    "sthv2_20486",
+    "sthv2_141131",
+    "sthv2_98728",
+    "sthv2_149097",
+    "sthv2_41806",
+    "sthv2_76911",
+    "sthv2_26794",
+    "sthv2_197564",
+    "sthv2_105375",
+    "sthv2_36127",
+    "sthv2_103438",
+    "sthv2_20002",
+    "sthv2_218751",
+    "sthv2_66186",
+    "sthv2_92472",
+    "sthv2_133893",
+    "sthv2_15380",
+    "sthv2_174979",
+    "sthv2_108105",
+    "sthv2_123579",
+    "sthv2_81859",
+    "sthv2_218896",
+    "sthv2_117652"
+  ],
+  "references": {
+    "sthv2_108351": {
+      "source_member": "sthv2_108351.webm",
+      "video_sha256": "5281be0825589a9f1ef530a820d2f29d22ffdfa70fe9bf2d4dfa1b333fee5816",
+      "png_sha256": "73042dc5cd5124eba7dac55f880d0159b9e2d49b5e5aa87757ed010fbdb4914a"
+    },
+    "sthv2_208007": {
+      "source_member": "sthv2_208007.webm",
+      "video_sha256": "69f18e0ce92de52d5fa4ecb74c73391616ce5ee70e4bf8c246f4a5531d9405e1",
+      "png_sha256": "d08b6473ca609daf87550cbdad7e38b26a9367108b7d62ed654db33873a74568"
+    },
+    "sthv2_198629": {
+      "source_member": "sthv2_198629.webm",
+      "video_sha256": "c17b57074afcb62042eede270bae1c8d7dbbbcb78c2e814e9dd58e9f861f5449",
+      "png_sha256": "ee92b624eb92afe3949f8bff354afac2fd9e5af1832b606feb7eef3a92e02ddc"
+    },
+    "sthv2_107102": {
+      "source_member": "sthv2_107102.webm",
+      "video_sha256": "b6acd1c1bd4608f2d3bf7abf4385fbd865ea8ba9a1241852c4bcfd07859c6abc",
+      "png_sha256": "ee7690ceba6bb53c2cc498e323ea6e822ed260f72555c09996c8fc69ca8e90c1"
+    },
+    "sthv2_20486": {
+      "source_member": "sthv2_20486.webm",
+      "video_sha256": "7a2922249773b18fb73f8ff927d81b3981ff21fe3ac21451f3aec01968083da5",
+      "png_sha256": "54c985df9a3df231bc68173b0996e912bbc8dfb728446119f2822244f6c73ae1"
+    },
+    "sthv2_141131": {
+      "source_member": "sthv2_141131.webm",
+      "video_sha256": "25b6a0a34e7f85245a7987171a41ab21576e700068294e8cb41b07ea0a4fa5d7",
+      "png_sha256": "9aa9e2c60606db33bbf42e4cb7162f1b30512b0d48ce6726cd04986ff0bc524b"
+    },
+    "sthv2_98728": {
+      "source_member": "sthv2_98728.webm",
+      "video_sha256": "5163f31dd7fa8b3c0e9b1062ac9f0b6bd06e056e1696a1744e13e1b8fa10c672",
+      "png_sha256": "485f13491da385ecb04491df7b848cd55baa99c05090514e1c69ddd895dd06e0"
+    },
+    "sthv2_149097": {
+      "source_member": "sthv2_149097.webm",
+      "video_sha256": "e9222aeb8e5c07c36096ca135b7caed59d886a730139373187152db1fb0c96a9",
+      "png_sha256": "381c86a131f02326659e9183fa5fbd95808348319f9c191f04ca33500881d8ce"
+    },
+    "sthv2_41806": {
+      "source_member": "sthv2_41806.webm",
+      "video_sha256": "d075c88a87c5e9477e22bdabc1b5f221c1fbf141e5e05e6f04e2e18009dd3149",
+      "png_sha256": "eaeaea899379efdf436fd1d61a8b00791a31ea412272d76880cf548a0166321f"
+    },
+    "sthv2_76911": {
+      "source_member": "sthv2_76911.webm",
+      "video_sha256": "8aaac01097ca35e2a34f8ae7a2f6179d01b7541203d40094afcae826b4349f3f",
+      "png_sha256": "40a03ac77e069aae847dfd1844462785763ef2bbd8edc94191394be719bbaf7b"
+    },
+    "sthv2_26794": {
+      "source_member": "sthv2_26794.webm",
+      "video_sha256": "fde89a7d1997d1872d07561611a9e3a5f8d9948ab3cb6aad9ee3d1770444e70a",
+      "png_sha256": "c5dda8e184f596867da12099d52361dd6d806da26cf225cd85d1511ef99fb9a6"
+    },
+    "sthv2_197564": {
+      "source_member": "sthv2_197564.webm",
+      "video_sha256": "b18badeed6d42c04c2cc80f1681656bd6b25635a6e2c9bc687576d54cd35890d",
+      "png_sha256": "ee1f62c261c197af9ba6780c23abdfb6347cea8d28f2a4d8e0039fe8c4bed6f1"
+    },
+    "sthv2_105375": {
+      "source_member": "sthv2_105375.webm",
+      "video_sha256": "3e4e0091890afda09885e352f043d91b7c6821fdc09ed21940ce5ba0ab57d241",
+      "png_sha256": "2040c60a8e37125783d29bb9b3dd74368c8d949de0aabb09ab29633895f4ff32"
+    },
+    "sthv2_36127": {
+      "source_member": "sthv2_36127.webm",
+      "video_sha256": "5e282e1cf9675197ee897e620ae7bcddb3d376a0722c5e78dd72586a4d933ab6",
+      "png_sha256": "64f6362012c757d395d9bfdfa855edc1787794d77b50455b8a2aa920df28c5d8"
+    },
+    "sthv2_103438": {
+      "source_member": "sthv2_103438.webm",
+      "video_sha256": "6ad49f336b23a90ec11edc2bd03ccf127570e689c58d69788108be08e5e81241",
+      "png_sha256": "e4baa7b54dfe926c6f1efa959a592691167dca024fbd569e589d76128a2f5753"
+    },
+    "sthv2_20002": {
+      "source_member": "sthv2_20002.webm",
+      "video_sha256": "6b1f9e4bb2c9512743d23e200f90877192c01b45df073967ab305d0f3c6916f0",
+      "png_sha256": "c70a2f747662b06b872ca4573a134d97cc2e37b71eb2f156512d5639cfca6cc2"
+    },
+    "sthv2_218751": {
+      "source_member": "sthv2_218751.webm",
+      "video_sha256": "fcbca9b9aca45fd7d669c95160a03d0cf5752e838e3bf86d6ef08ada2bc2ae83",
+      "png_sha256": "9b1dc79bd2961a78c35f4d754eb6b8daff5da7bd7fbb347a9e50eeab04376d01"
+    },
+    "sthv2_66186": {
+      "source_member": "sthv2_66186.webm",
+      "video_sha256": "6498164a4e1f13d6697df35454fcd765da23a0bc8a7eaf9f816e7cc47803fb4b",
+      "png_sha256": "93590708aea80abc9fa64f95cff45f51a776b862e00b7079ddbba225866c8c03"
+    },
+    "sthv2_92472": {
+      "source_member": "sthv2_92472.webm",
+      "video_sha256": "d851daaeb10848ae6695edf80a40c425ec1043491ca2a701f98fcaca80f2dd29",
+      "png_sha256": "e5e60be2bc16a9f0fa980d897bb55fb12071d4cd0fce14f44a50d4e46cd8511f"
+    },
+    "sthv2_133893": {
+      "source_member": "sthv2_133893.webm",
+      "video_sha256": "ea2d9db067df9ef43e915d3e713482a9bd4ecf5a1f43bcc3eeea1ad7b63daf27",
+      "png_sha256": "e165fc163db69f938bdc5d97cbde9c962ddb1688895fcaa05709ddf3ec849616"
+    },
+    "sthv2_15380": {
+      "source_member": "sthv2_15380.webm",
+      "video_sha256": "c85eb1f5b6dcad05176ede486a3878d4e66fb598dd639cbd4ae7a3f8ddb390ac",
+      "png_sha256": "bff20871332cc319bb7e5cbcdee2d391daa847015f83d3e34586ace97750636d"
+    },
+    "sthv2_174979": {
+      "source_member": "sthv2_174979.webm",
+      "video_sha256": "cf888a50ee91715af6fa7d9281e222fc548601cf6a83d4899306d7138953d0af",
+      "png_sha256": "863bfc8a2bce7f0c3447e869f08a264695eacfe40e2b8f08a5cff98801906a0e"
+    },
+    "sthv2_108105": {
+      "source_member": "sthv2_108105.webm",
+      "video_sha256": "ccb7c026e59f3e3358c46ff5c4d348a095de60962d584a92483b1bd105d581f4",
+      "png_sha256": "0884619ace3402521a7184740bf740240868c6d6d356c0f18540a7074fcc4941"
+    },
+    "sthv2_123579": {
+      "source_member": "sthv2_123579.webm",
+      "video_sha256": "a3a6fc3752bd18af676af404c47826a5a53229ffbe2cbc403076b04064a3b704",
+      "png_sha256": "d2cc55c8e95577d6ed07bc2ea44c87b74448ddc746b18e5ca40a75eb9e908a5a"
+    },
+    "sthv2_81859": {
+      "source_member": "sthv2_81859.webm",
+      "video_sha256": "f3260aaf0b466d46a5b849e62b85d99e8d125ce6000fc6e275678e6f5b93cc23",
+      "png_sha256": "a4a328e79a0dc5cffeca5a27f0cf12b2e8b5d346bedcf0e55a0bcc34331774e0"
+    },
+    "sthv2_218896": {
+      "source_member": "sthv2_218896.webm",
+      "video_sha256": "4c510f1dd1d2c3976a6e5d71f5841addac280fea0f0111f816e67e843c4fe7f9",
+      "png_sha256": "13b5638279d939a498cd1d317bcef20ac3d1b6eae1c17ef34314cc99a0a9741f"
+    },
+    "sthv2_117652": {
+      "source_member": "sthv2_117652.webm",
+      "video_sha256": "88c8784f6a9a515b67ab643ece0ed486469dc902a74f34ee8752bb901d0e5793",
+      "png_sha256": "ff8851d70d129ecf3bb232b48aee172e410a3c3f5d9d64e516beaffd38890e77"
+    }
+  },
+  "fixed_protocol": {
+    "seeds": [
+      42,
+      123
+    ],
+    "steps": 12,
+    "skip": 4,
+    "frames": 49,
+    "height": 480,
+    "width": 720,
+    "target_frame": 24,
+    "guidance": 6.0,
+    "prompt": "a high quality video of the scene",
+    "arms": [
+      "relocated all-on reference",
+      "skip first four conditioning steps"
+    ],
+    "primary_metric": "LPIPS-Alex v0.1 at the target frame",
+    "analysis_unit": "source; average the two seed-wise paired differences first"
+  },
+  "scope": "New fixed-schedule comparison, frozen after earlier SSv2 and DAVIS results; all previous outcomes remain reportable. This does not recover the historical 27-source design or its other schedules; one shard limits representativeness."
+}

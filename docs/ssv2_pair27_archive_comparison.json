@@ -1,0 +1,227 @@
+{
+  "source_repository": "morpheushoc/something-something-v2",
+  "source_revision": "bc4a6e2b1c32e0b3608baf1d1a837b582f0057a8",
+  "manifest_sha256": "b36930b573729e143c869f6d14aa19533add3db3d39a7997d0f9042170aace82",
+  "design_sha256": "2be9c84882eb01cce20b7e2408bc8a5787b979c9f847ddf4c62aa2d91755d0aa",
+  "part_sha256_verified": 20,
+  "records": [
+    {
+      "sample_id": "sthv2_108351",
+      "archive_member": "20bn-something-something-v2/108351.webm",
+      "size_bytes": 97544,
+      "archive_video_sha256": "5281be0825589a9f1ef530a820d2f29d22ffdfa70fe9bf2d4dfa1b333fee5816",
+      "derived_video_sha256": "5281be0825589a9f1ef530a820d2f29d22ffdfa70fe9bf2d4dfa1b333fee5816",
+      "identical": true
+    },
+    {
+      "sample_id": "sthv2_208007",
+      "archive_member": "20bn-something-something-v2/208007.webm",
+      "size_bytes": 96426,
+      "archive_video_sha256": "69f18e0ce92de52d5fa4ecb74c73391616ce5ee70e4bf8c246f4a5531d9405e1",
+      "derived_video_sha256": "69f18e0ce92de52d5fa4ecb74c73391616ce5ee70e4bf8c246f4a5531d9405e1",
+      "identical": true
+    },
+    {
+      "sample_id": "sthv2_198629",
+      "archive_member": "20bn-something-something-v2/198629.webm",
+      "size_bytes": 43611,
+      "archive_video_sha256": "c17b57074afcb62042eede270bae1c8d7dbbbcb78c2e814e9dd58e9f861f5449",
+      "derived_video_sha256": "c17b57074afcb62042eede270bae1c8d7dbbbcb78c2e814e9dd58e9f861f5449",
+      "identical": true
+    },
+    {
+      "sample_id": "sthv2_107102",
+      "archive_member": "20bn-something-something-v2/107102.webm",
+      "size_bytes": 74976,
+      "archive_video_sha256": "b6acd1c1bd4608f2d3bf7abf4385fbd865ea8ba9a1241852c4bcfd07859c6abc",
+      "derived_video_sha256": "b6acd1c1bd4608f2d3bf7abf4385fbd865ea8ba9a1241852c4bcfd07859c6abc",
+      "identical": true
+    },
+    {
+      "sample_id": "sthv2_20486",
+      "archive_member": "20bn-something-something-v2/20486.webm",
+      "size_bytes": 61679,
+      "archive_video_sha256": "7a2922249773b18fb73f8ff927d81b3981ff21fe3ac21451f3aec01968083da5",
+      "derived_video_sha256": "7a2922249773b18fb73f8ff927d81b3981ff21fe3ac21451f3aec01968083da5",
+      "identical": true
+    },
+    {
+      "sample_id": "sthv2_141131",
+      "archive_member": "20bn-something-something-v2/141131.webm",
+      "size_bytes": 118699,
+      "archive_video_sha256": "25b6a0a34e7f85245a7987171a41ab21576e700068294e8cb41b07ea0a4fa5d7",
+      "derived_video_sha256": "25b6a0a34e7f85245a7987171a41ab21576e700068294e8cb41b07ea0a4fa5d7",
+      "identical": true
+    },
+    {
+      "sample_id": "sthv2_98728",
+      "archive_member": "20bn-something-something-v2/98728.webm",
+      "size_bytes": 79875,
+      "archive_video_sha256": "5163f31dd7fa8b3c0e9b1062ac9f0b6bd06e056e1696a1744e13e1b8fa10c672",
+      "derived_video_sha256": "5163f31dd7fa8b3c0e9b1062ac9f0b6bd06e056e1696a1744e13e1b8fa10c672",
+      "identical": true
+    },
+    {
+      "sample_id": "sthv2_149097",
+      "archive_member": "20bn-something-something-v2/149097.webm",
+      "size_bytes": 127768,
+      "archive_video_sha256": "e9222aeb8e5c07c36096ca135b7caed59d886a730139373187152db1fb0c96a9",
+      "derived_video_sha256": "e9222aeb8e5c07c36096ca135b7caed59d886a730139373187152db1fb0c96a9",
+      "identical": true
+    },
+    {
+      "sample_id": "sthv2_41806",
+      "archive_member": "20bn-something-something-v2/41806.webm",
+      "size_bytes": 77932,
+      "archive_video_sha256": "d075c88a87c5e9477e22bdabc1b5f221c1fbf141e5e05e6f04e2e18009dd3149",
+      "derived_video_sha256": "d075c88a87c5e9477e22bdabc1b5f221c1fbf141e5e05e6f04e2e18009dd3149",
+      "identical": true
+    },
+    {
+      "sample_id": "sthv2_76911",
+      "archive_member": "20bn-something-something-v2/76911.webm",
+      "size_bytes": 89301,
+      "archive_video_sha256": "8aaac01097ca35e2a34f8ae7a2f6179d01b7541203d40094afcae826b4349f3f",
+      "derived_video_sha256": "8aaac01097ca35e2a34f8ae7a2f6179d01b7541203d40094afcae826b4349f3f",
+      "identical": true
+    },
+    {
+      "sample_id": "sthv2_26794",
+      "archive_member": "20bn-something-something-v2/26794.webm",
+      "size_bytes": 100359,
+      "archive_video_sha256": "fde89a7d1997d1872d07561611a9e3a5f8d9948ab3cb6aad9ee3d1770444e70a",
+      "derived_video_sha256": "fde89a7d1997d1872d07561611a9e3a5f8d9948ab3cb6aad9ee3d1770444e70a",
+      "identical": true
+    },
+    {
+      "sample_id": "sthv2_197564",
+      "archive_member": "20bn-something-something-v2/197564.webm",
+      "size_bytes": 109259,
+      "archive_video_sha256": "b18badeed6d42c04c2cc80f1681656bd6b25635a6e2c9bc687576d54cd35890d",
+      "derived_video_sha256": "b18badeed6d42c04c2cc80f1681656bd6b25635a6e2c9bc687576d54cd35890d",
+      "identical": true
+    },
+    {
+      "sample_id": "sthv2_105375",
+      "archive_member": "20bn-something-something-v2/105375.webm",
+      "size_bytes": 62348,
+      "archive_video_sha256": "3e4e0091890afda09885e352f043d91b7c6821fdc09ed21940ce5ba0ab57d241",
+      "derived_video_sha256": "3e4e0091890afda09885e352f043d91b7c6821fdc09ed21940ce5ba0ab57d241",
+      "identical": true
+    },
+    {
+      "sample_id": "sthv2_36127",
+      "archive_member": "20bn-something-something-v2/36127.webm",
+      "size_bytes": 255104,
+      "archive_video_sha256": "5e282e1cf9675197ee897e620ae7bcddb3d376a0722c5e78dd72586a4d933ab6",
+      "derived_video_sha256": "5e282e1cf9675197ee897e620ae7bcddb3d376a0722c5e78dd72586a4d933ab6",
+      "identical": true
+    },
+    {
+      "sample_id": "sthv2_103438",
+      "archive_member": "20bn-something-something-v2/103438.webm",
+      "size_bytes": 94686,
+      "archive_video_sha256": "6ad49f336b23a90ec11edc2bd03ccf127570e689c58d69788108be08e5e81241",
+      "derived_video_sha256": "6ad49f336b23a90ec11edc2bd03ccf127570e689c58d69788108be08e5e81241",
+      "identical": true
+    },
+    {
+      "sample_id": "sthv2_20002",
+      "archive_member": "20bn-something-something-v2/20002.webm",
+      "size_bytes": 68129,
+      "archive_video_sha256": "6b1f9e4bb2c9512743d23e200f90877192c01b45df073967ab305d0f3c6916f0",
+      "derived_video_sha256": "6b1f9e4bb2c9512743d23e200f90877192c01b45df073967ab305d0f3c6916f0",
+      "identical": true
+    },
+    {
+      "sample_id": "sthv2_218751",
+      "archive_member": "20bn-something-something-v2/218751.webm",
+      "size_bytes": 104421,
+      "archive_video_sha256": "fcbca9b9aca45fd7d669c95160a03d0cf5752e838e3bf86d6ef08ada2bc2ae83",
+      "derived_video_sha256": "fcbca9b9aca45fd7d669c95160a03d0cf5752e838e3bf86d6ef08ada2bc2ae83",
+      "identical": true
+    },
+    {
+      "sample_id": "sthv2_66186",
+      "archive_member": "20bn-something-something-v2/66186.webm",
+      "size_bytes": 85819,
+      "archive_video_sha256": "6498164a4e1f13d6697df35454fcd765da23a0bc8a7eaf9f816e7cc47803fb4b",
+      "derived_video_sha256": "6498164a4e1f13d6697df35454fcd765da23a0bc8a7eaf9f816e7cc47803fb4b",
+      "identical": true
+    },
+    {
+      "sample_id": "sthv2_92472",
+      "archive_member": "20bn-something-something-v2/92472.webm",
+      "size_bytes": 89680,
+      "archive_video_sha256": "d851daaeb10848ae6695edf80a40c425ec1043491ca2a701f98fcaca80f2dd29",
+      "derived_video_sha256": "d851daaeb10848ae6695edf80a40c425ec1043491ca2a701f98fcaca80f2dd29",
+      "identical": true
+    },
+    {
+      "sample_id": "sthv2_133893",
+      "archive_member": "20bn-something-something-v2/133893.webm",
+      "size_bytes": 103984,
+      "archive_video_sha256": "ea2d9db067df9ef43e915d3e713482a9bd4ecf5a1f43bcc3eeea1ad7b63daf27",
+      "derived_video_sha256": "ea2d9db067df9ef43e915d3e713482a9bd4ecf5a1f43bcc3eeea1ad7b63daf27",
+      "identical": true
+    },
+    {
+      "sample_id": "sthv2_15380",
+      "archive_member": "20bn-something-something-v2/15380.webm",
+      "size_bytes": 63482,
+      "archive_video_sha256": "c85eb1f5b6dcad05176ede486a3878d4e66fb598dd639cbd4ae7a3f8ddb390ac",
+      "derived_video_sha256": "c85eb1f5b6dcad05176ede486a3878d4e66fb598dd639cbd4ae7a3f8ddb390ac",
+      "identical": true
+    },
+    {
+      "sample_id": "sthv2_174979",
+      "archive_member": "20bn-something-something-v2/174979.webm",
+      "size_bytes": 48178,
+      "archive_video_sha256": "cf888a50ee91715af6fa7d9281e222fc548601cf6a83d4899306d7138953d0af",
+      "derived_video_sha256": "cf888a50ee91715af6fa7d9281e222fc548601cf6a83d4899306d7138953d0af",
+      "identical": true
+    },
+    {
+      "sample_id": "sthv2_108105",
+      "archive_member": "20bn-something-something-v2/108105.webm",
+      "size_bytes": 66683,
+      "archive_video_sha256": "ccb7c026e59f3e3358c46ff5c4d348a095de60962d584a92483b1bd105d581f4",
+      "derived_video_sha256": "ccb7c026e59f3e3358c46ff5c4d348a095de60962d584a92483b1bd105d581f4",
+      "identical": true
+    },
+    {
+      "sample_id": "sthv2_123579",
+      "archive_member": "20bn-something-something-v2/123579.webm",
+      "size_bytes": 109697,
+      "archive_video_sha256": "a3a6fc3752bd18af676af404c47826a5a53229ffbe2cbc403076b04064a3b704",
+      "derived_video_sha256": "a3a6fc3752bd18af676af404c47826a5a53229ffbe2cbc403076b04064a3b704",
+      "identical": true
+    },
+    {
+      "sample_id": "sthv2_81859",
+      "archive_member": "20bn-something-something-v2/81859.webm",
+      "size_bytes": 67534,
+      "archive_video_sha256": "f3260aaf0b466d46a5b849e62b85d99e8d125ce6000fc6e275678e6f5b93cc23",
+      "derived_video_sha256": "f3260aaf0b466d46a5b849e62b85d99e8d125ce6000fc6e275678e6f5b93cc23",
+      "identical": true
+    },
+    {
+      "sample_id": "sthv2_218896",
+      "archive_member": "20bn-something-something-v2/218896.webm",
+      "size_bytes": 100364,
+      "archive_video_sha256": "4c510f1dd1d2c3976a6e5d71f5841addac280fea0f0111f816e67e843c4fe7f9",
+      "derived_video_sha256": "4c510f1dd1d2c3976a6e5d71f5841addac280fea0f0111f816e67e843c4fe7f9",
+      "identical": true
+    },
+    {
+      "sample_id": "sthv2_117652",
+      "archive_member": "20bn-something-something-v2/117652.webm",
+      "size_bytes": 96741,
+      "archive_video_sha256": "88c8784f6a9a515b67ab643ece0ed486469dc902a74f34ee8752bb901d0e5793",
+      "derived_video_sha256": "88c8784f6a9a515b67ab643ece0ed486469dc902a74f34ee8752bb901d0e5793",
+      "identical": true
+    }
+  ],
+  "all_identical": true,
+  "scope": "Matching hosted copies do not establish official origin or recover historical run records."
+}

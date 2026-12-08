@@ -84,6 +84,9 @@ experiment uses the separate runner below.
 
 ## Interior-keyframe experiment
 
+For the separate new 27-source paired SSv2 panel and its hash-checked inputs,
+see [SSv2 paired-panel reproduction](docs/SSV2_PAIR27_REPRODUCTION.md).
+
 The corrected entry point is `scripts/run_interior_e2e.py`. It moves the
 image condition into the interior latent slot before applying schedules.
 The reference baseline is all-on conditioning at that same interior slot.
