@@ -67,3 +67,24 @@ for interface, record in interface_records['records'].items():
                                  [1.] * (interface_design['steps'] - interface_design['skip']))
         deltas[source] = skip['lpips'] - native['lpips']
     print('interface_' + interface, 'skip-minus-native LPIPS', deltas)
+
+ssv2_source = json.loads((root / 'docs/ssv2_source_design.json').read_text(encoding='utf-8'))
+ssv2_design = json.loads((root / 'docs/interface_ssv2_design.json').read_text(encoding='utf-8'))
+ssv2 = json.loads((root / 'docs/interface_ssv2_results.json').read_text(encoding='utf-8'))
+assert {row['source']: row['reference_sha256'] for row in ssv2_source['records']} == ssv2_design['sources']
+rows = {(row['source'], row['arm']): row for row in ssv2['rows']}
+checks = {(row['source'], row['arm']): row for row in ssv2['upstream_lpips_cpu_recheck']['scores']}
+assert len(rows) == len(checks) == 2 * len(ssv2_design['sources'])
+deltas = {}
+for source in ssv2_design['sources']:
+    native, skip = rows[source, 'native'], rows[source, 'skip']
+    assert native['gamma'] == [1.] * ssv2_design['steps']
+    assert skip['gamma'] == ([0.] * ssv2_design['skip'] +
+                             [1.] * (ssv2_design['steps'] - ssv2_design['skip']))
+    for row in (native, skip):
+        check = checks[source, row['arm']]
+        assert row['reference_sha256'] == check['reference_sha256']
+        assert row['frame_hashes']['24'] == check['target_sha256']
+        np.testing.assert_allclose(row['lpips'], check['recomputed'], rtol=0, atol=6e-8)
+    deltas[source] = skip['lpips'] - native['lpips']
+print('interface_ssv2_concat', 'skip-minus-native LPIPS', deltas)

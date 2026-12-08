@@ -1,0 +1,26 @@
+{
+  "steps": 12,
+  "skip": 4,
+  "frame": 24,
+  "frames": 49,
+  "seed": 123,
+  "dimensions": {
+    "concat": [
+      720,
+      480
+    ],
+    "mask": [
+      720,
+      480
+    ],
+    "token": [
+      704,
+      480
+    ]
+  },
+  "sources": {
+    "sthv2_48037": "a2d05f70a4ae8d0cbd63e5686ba7dbddfcc8f165bbd4783a2cd6214824d5a3ae",
+    "sthv2_167388": "89535d8ad656c88cb0046f89524ef8e1b81a479482f4acc2f3851cbfe535d031"
+  },
+  "selection": "Two videos chosen by SHA-256 ordering within the first published shard before generation."
+}

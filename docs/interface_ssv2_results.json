@@ -1,0 +1,207 @@
+{
+  "scope": "Two preselected SSv2 sources; descriptive matched schedule pairs.",
+  "source_record_sha256": "b6cd931c38e4918f85b6c4035da070fa03712637d6a560ef8dec1f0ed71edefc",
+  "model_id": "CogVideoX-5b-I2V",
+  "model_revision": null,
+  "torch": "2.10.0+cu128",
+  "diffusers": "0.35.2",
+  "gpu": "NVIDIA PG506-232",
+  "rows": [
+    {
+      "source": "sthv2_48037",
+      "arm": "native",
+      "seconds": 74.50149999605492,
+      "gamma": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "frame_hashes": {
+        "0": "6fced818d2b621b84677488845e1ffdf66c889ee2c4ad578a217cd113d2e7e68",
+        "8": "7b1ca9443da334c14eccc6e6b39a08243f8c7d85e61d1a87bcfb6049da494b60",
+        "16": "663faa52f81f74986d10cf6ecb0a56f2951a681d2b100d87d4f22dc232f96f09",
+        "24": "f6a9c0ced08c620e7a23dc06bedeaa1069fdc31fd309d145c0da43c2959fae24",
+        "32": "0cb20da8d4cd9d9392aea381c702baa15b726921fb0d50b9d18327f2dab30e63",
+        "40": "caa0b1241c414f8f1d5fb38b1bf4e32695d9e12eb6d2a068eb478fd2c84f6429",
+        "48": "12f5062b9511b54df6bc727622d0bb5862b52b20c8ee44ff83e000a1534c04ae"
+      },
+      "video_pixel_sha256": "fdcc1b9f848a73c2e1574860ce5ae7f98ecbfd8cb1d16e03b7f222d1b4a4ccb1",
+      "reference_sha256": "bee58fdf75ef39094c3e7110fbf8e85883d9d19787adb1a34420c23122c7fe3f",
+      "lpips": 0.1619839072227478
+    },
+    {
+      "source": "sthv2_48037",
+      "arm": "skip",
+      "seconds": 71.55447100801393,
+      "gamma": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "frame_hashes": {
+        "0": "4550094b390fe0e84cefea5b481d81dd48c5f5dd457df0aaa26f747741e131c9",
+        "8": "123d65f7601480e861a97229ee7922651a8e44dabe144cb1441e38f78a29d20e",
+        "16": "225445d3a9b468c7fa0957ac1e39976b91a543aab20e5a07c751dabc75e7b889",
+        "24": "e389791af332c8bfea40eee1d337a3c2897f83fdc79d2a80347a5eeae8053ccb",
+        "32": "142ff507312ca03c08aabe755a9f816160a119766d74bfa907f9870e0813168e",
+        "40": "739ee0a588039620817d77b7cbb655cac66f293e98a77f0d02ff3c018ba88389",
+        "48": "86f3e808d03665de07d3f32b0958e22be60996acc9953d51c38943b243ef943c"
+      },
+      "video_pixel_sha256": "de42fe77860d4704fb044d6a3fda89a38702c626d41e7dd88a8294a9b5e56fb8",
+      "reference_sha256": "bee58fdf75ef39094c3e7110fbf8e85883d9d19787adb1a34420c23122c7fe3f",
+      "lpips": 0.30925798416137695
+    },
+    {
+      "source": "sthv2_167388",
+      "arm": "native",
+      "seconds": 71.5873822059948,
+      "gamma": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "frame_hashes": {
+        "0": "e3039a1a0674815f00479c57d07cac92c61f23278e06c802f767f30f59dab191",
+        "8": "91328988cb7788d430ba64b6f643ab31397439b968f167d2c53787ed826b8f4b",
+        "16": "9a0fd58cd3c037aa244932ebe3b269a5557c84261bde5ec1015a43fb6fa02b14",
+        "24": "2f9f7bd20024c2d5fb774e030fb7a2af277ae3b1faaf01e7a04cdbfd341bb278",
+        "32": "7bfede493a1e46b100c7b30f4eb01c5c6bfa22574bccee5f0e68888dac44e12d",
+        "40": "8213a8ccf89a446a0e5505eea725939821174147baabf9e185c8947820c18ce8",
+        "48": "8de2de4641f1e7ac14ba3fc0955e8a297c3a5f69c811651fce17b2b68f70eebb"
+      },
+      "video_pixel_sha256": "f85ff6611a6bf7b6ed14931b5278393b22d7ecb5c199ac49dc39f6507c190c52",
+      "reference_sha256": "95523477e622046c5f880975f7868bba347460f575e1636a3c4867446f00470c",
+      "lpips": 0.27411162853240967
+    },
+    {
+      "source": "sthv2_167388",
+      "arm": "skip",
+      "seconds": 71.60498907091096,
+      "gamma": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "frame_hashes": {
+        "0": "21fb4f69c139f8fdbdcc795ae105021ed83e1468215cc47ffbfcf425f053f330",
+        "8": "0bd5195720cbf3d69c5ccc558771c4e0873dd01502c00e481ecd2dc9c388c1a8",
+        "16": "f79230e836d5baf1bdb253bb41472561c3b0833809583518bb3076687acf27c7",
+        "24": "7af6c355d80ec60284052789623b9ff4dc8585e88597c058830b399c3207ea8a",
+        "32": "64ecd3bd9934503ba0fe0b1ed970c9d181e33f019004a29e73f3a144897b9f2d",
+        "40": "13220979d6f23b0b663e1ac09a17b6679af05b69db1ca39e458f7072b8a08705",
+        "48": "e3913e0d2ebcc628aedd8c5a2385cc51b9e5ebf0de2cd7221709d34debd2ce5a"
+      },
+      "video_pixel_sha256": "8a24945eb790bb4cebd783d2474504d4278382638dd6913ac7bd22cf9c419e1f",
+      "reference_sha256": "95523477e622046c5f880975f7868bba347460f575e1636a3c4867446f00470c",
+      "lpips": 0.1828816533088684
+    }
+  ],
+  "upstream_lpips_cpu_recheck": {
+    "method": "upstream lpips.LPIPS Alex v0.1, separate torchvision/PIL preprocessing",
+    "device": "cpu",
+    "lpips_version": "0.1.4",
+    "torch_version": "2.4.1+cu121",
+    "torchvision_version": "0.19.1+cu121",
+    "model_state_sha256": "dcac8b0995e729ecc254c2af1e343a61a512ebbac89acebaa0d2d43512f221b9",
+    "scores": [
+      {
+        "source": "sthv2_48037",
+        "arm": "native",
+        "original": 0.1619839072227478,
+        "recomputed": 0.1619839370250702,
+        "absolute_error": 2.9802322387695312e-08,
+        "reference_sha256": "bee58fdf75ef39094c3e7110fbf8e85883d9d19787adb1a34420c23122c7fe3f",
+        "target_sha256": "f6a9c0ced08c620e7a23dc06bedeaa1069fdc31fd309d145c0da43c2959fae24",
+        "shape": [
+          1,
+          3,
+          480,
+          720
+        ]
+      },
+      {
+        "source": "sthv2_48037",
+        "arm": "skip",
+        "original": 0.30925798416137695,
+        "recomputed": 0.30925804376602173,
+        "absolute_error": 5.960464477539063e-08,
+        "reference_sha256": "bee58fdf75ef39094c3e7110fbf8e85883d9d19787adb1a34420c23122c7fe3f",
+        "target_sha256": "e389791af332c8bfea40eee1d337a3c2897f83fdc79d2a80347a5eeae8053ccb",
+        "shape": [
+          1,
+          3,
+          480,
+          720
+        ]
+      },
+      {
+        "source": "sthv2_167388",
+        "arm": "native",
+        "original": 0.27411162853240967,
+        "recomputed": 0.27411162853240967,
+        "absolute_error": 0.0,
+        "reference_sha256": "95523477e622046c5f880975f7868bba347460f575e1636a3c4867446f00470c",
+        "target_sha256": "2f9f7bd20024c2d5fb774e030fb7a2af277ae3b1faaf01e7a04cdbfd341bb278",
+        "shape": [
+          1,
+          3,
+          480,
+          720
+        ]
+      },
+      {
+        "source": "sthv2_167388",
+        "arm": "skip",
+        "original": 0.1828816533088684,
+        "recomputed": 0.1828816533088684,
+        "absolute_error": 0.0,
+        "reference_sha256": "95523477e622046c5f880975f7868bba347460f575e1636a3c4867446f00470c",
+        "target_sha256": "7af6c355d80ec60284052789623b9ff4dc8585e88597c058830b399c3207ea8a",
+        "shape": [
+          1,
+          3,
+          480,
+          720
+        ]
+      }
+    ],
+    "max_absolute_error": 5.960464477539063e-08,
+    "results_sha256": "b6cd931c38e4918f85b6c4035da070fa03712637d6a560ef8dec1f0ed71edefc"
+  }
+}

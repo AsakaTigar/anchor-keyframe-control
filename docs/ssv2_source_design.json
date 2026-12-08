@@ -1,0 +1,19 @@
+{
+  "selection": "Two videos chosen by SHA-256 ordering within the first published shard before generation.",
+  "salt": "TCE-3915-SSV2-transfer-20261208",
+  "source_repository": "zengxianyu/sthv2-frame-pairs",
+  "repository_revision": "2782b98e40258049d4bb7fe3a58d06b0509eb7e4",
+  "archive_sha256": "1fec26b950be7f0a18445ae2818b6601fa5130ed974e71f8f20b81f9562c99dc",
+  "records": [
+    {
+      "source": "sthv2_48037",
+      "video_sha256": "4c71de14eaae508800ca11da94e3b40ecfc6bbc649f4aa03d2ee1f05c555885f",
+      "reference_sha256": "a2d05f70a4ae8d0cbd63e5686ba7dbddfcc8f165bbd4783a2cd6214824d5a3ae"
+    },
+    {
+      "source": "sthv2_167388",
+      "video_sha256": "4ce3a27a62d2e9b9148f845a7e65a6a4fc65e5990040d9ef93adbaa13213f161",
+      "reference_sha256": "89535d8ad656c88cb0046f89524ef8e1b81a479482f4acc2f3851cbfe535d031"
+    }
+  ]
+}

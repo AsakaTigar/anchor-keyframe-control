@@ -108,6 +108,8 @@ The matched qualitative comparison across the concat, mask and token
 interfaces has a separate generation entry point. See
 [the interface comparison protocol](docs/INTERFACE_COMPARISON.md) for the
 frozen DAVIS inputs, checkpoint revisions, generation settings and limitations.
+The [SSv2 transfer protocol](docs/SSV2_TRANSFER.md) documents the two
+preselected source frames, matched schedules and independent CPU recheck.
 
 ## Repo layout
 
