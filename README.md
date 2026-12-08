@@ -98,6 +98,11 @@ abstained to the all-on interior baseline without proposing a candidate. In the
 archived eight-step run, the probe classified `Persistent` and proposed `K=1`.
 The source-level guard vetoed deployment because the one-sided upper bound on
 candidate-minus-native LPIPS was +0.03925, above the prespecified zero margin.
+The repository also contains frozen DAVIS split recipes and numerical records
+for a 12-scene independent replication and a 12-step animal-scene trial. Their
+classifier and guard outcomes can be checked with
+`python scripts/audit_public_records.py`; these checks use logged source-level
+summaries rather than regenerating the videos.
 
 ## Repo layout
 

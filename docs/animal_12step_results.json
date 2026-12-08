@@ -1,0 +1,1313 @@
+{
+  "manifest": {
+    "scope": "CogVideoX-5B-I2V relocated interior latent-slot experiment; not stock first-frame I2V",
+    "condition_site": {
+      "frame_index": 24,
+      "temporal_factor": 4,
+      "latent_slot_zero_based": 6,
+      "latent_frames": 13,
+      "native_reference": "gamma=1 on the relocated interior slot",
+      "null_path": "gamma=0 zero condition channels on the relocated interior slot"
+    },
+    "model": "CogVideoX-5b-I2V (local snapshot)",
+    "model_config_sha256": {
+      "model_index.json": "dc7e10203a3d10307e19d35026fd8d52b78fe52c0b0d770fe710e17441affd29",
+      "transformer/config.json": "c99b9c27aba51f362f6195652eedb2576fa6cc5b9fceaedc00028a4a1679f1d2",
+      "vae/config.json": "fe8805ed9e30af09fecf04f870a2f11391cea21ddf1446fe22ba220fa4538238",
+      "scheduler/scheduler_config.json": "247ecd6635dae7bf889a7ec69ba951c44d746cb4edef13b9c3b1b16bfeeedba5"
+    },
+    "model_weight_files": [
+      {
+        "path": "text_encoder/model-00001-of-00002.safetensors",
+        "bytes": 4994582224
+      },
+      {
+        "path": "text_encoder/model-00002-of-00002.safetensors",
+        "bytes": 4530066360
+      },
+      {
+        "path": "transformer/diffusion_pytorch_model-00001-of-00003.safetensors",
+        "bytes": 4992465072
+      },
+      {
+        "path": "transformer/diffusion_pytorch_model-00002-of-00003.safetensors",
+        "bytes": 4985800640
+      },
+      {
+        "path": "transformer/diffusion_pytorch_model-00003-of-00003.safetensors",
+        "bytes": 1272025856
+      },
+      {
+        "path": "vae/diffusion_pytorch_model.safetensors",
+        "bytes": 862388596
+      }
+    ],
+    "code_sha256": {
+      "runner": "27413ba363ed3d85a7d37e4db34192530a4eea8b118815f825f836508058e995",
+      "interior_contract": "09717ec24ea5be8d5a3ee0a645e41d9908526941c28bcc2fae7f3d5ff943ea53"
+    },
+    "input_sha256": {
+      "koala": "34b987bef703164a087b4698cb63d38e8c4dd9889400f2b4b367789aa2288f6d",
+      "dog-agility": "2875218d7d604f384ef3bb72a64c5e137d4d763985c0676a121ac07bce6ad8be",
+      "elephant": "a9cb0fffd2dcd83971faf1933a620c13c7c4856af8ab2a77826679866a7faaa0",
+      "bear": "c6e26301c34683297ae1e60e1d53d571e9e09fe29966e0a0ade1b81efcaf80fd",
+      "horsejump-low": "0447802ed730eeeaba82bd37aa174c3f3fa3b304e2d0ae70fee67dab62d35d19",
+      "dogs-scale": "18524bf61134abe43d7447f6184d1b8028427ba580000201043317b6b3c421f0",
+      "rhino": "1daa2de549388533629d6fd449d724df0d9de7d7d2ee338cb1aef382e3c61fe5",
+      "mallard-fly": "d6641f7fcb28b419fe4caf11ca006a4bd7220b844b04db7e56ea06a1c75425dd"
+    },
+    "environment": {
+      "torch": "2.4.1+cu121",
+      "cuda": "12.1",
+      "diffusers": "0.35.2",
+      "transformers": "4.57.1",
+      "numpy": "1.26.4",
+      "gpu": "Tesla V100-SXM2-32GB"
+    },
+    "protocol": {
+      "prompt": "a high quality video of the scene",
+      "seed": 123,
+      "floor_seed": 123,
+      "steps": 12,
+      "frames": 49,
+      "p": 24,
+      "height": 480,
+      "width": 720,
+      "guidance": 6.0,
+      "m": 4,
+      "eps": 0.1,
+      "gamma_center": 0.5,
+      "probe_pair_same_anchor": true,
+      "probe_pair_same_seed": true,
+      "probe_and_guard_sources_disjoint": true,
+      "delta_NI": 0.0,
+      "guard_metric": "LPIPS-Alex at frame p",
+      "heldout_n": 2
+    }
+  },
+  "probe": {
+    "m": 4,
+    "eps": 0.1,
+    "center": 0.5,
+    "seed": 123,
+    "floor_seed": 123,
+    "probe_sources": [
+      "koala",
+      "dog-agility",
+      "elephant"
+    ],
+    "guard_sources": [
+      "bear",
+      "horsejump-low",
+      "dogs-scale"
+    ],
+    "heldout_sources": [
+      "rhino",
+      "mallard-fly"
+    ],
+    "V": [
+      [
+        1.0,
+        -1.0,
+        -1.0,
+        -1.0
+      ],
+      [
+        -1.0,
+        -1.0,
+        -1.0,
+        -1.0
+      ],
+      [
+        1.0,
+        -1.0,
+        1.0,
+        1.0
+      ],
+      [
+        1.0,
+        -1.0,
+        -1.0,
+        1.0
+      ],
+      [
+        1.0,
+        1.0,
+        -1.0,
+        -1.0
+      ],
+      [
+        1.0,
+        -1.0,
+        1.0,
+        -1.0
+      ],
+      [
+        1.0,
+        1.0,
+        1.0,
+        -1.0
+      ],
+      [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      [
+        -1.0,
+        1.0,
+        1.0,
+        -1.0
+      ],
+      [
+        -1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      [
+        1.0,
+        1.0,
+        1.0,
+        -1.0
+      ],
+      [
+        1.0,
+        -1.0,
+        -1.0,
+        1.0
+      ]
+    ],
+    "gamma_plus": [
+      [
+        0.6,
+        0.4,
+        0.4,
+        0.4
+      ],
+      [
+        0.4,
+        0.4,
+        0.4,
+        0.4
+      ],
+      [
+        0.6,
+        0.4,
+        0.6,
+        0.6
+      ],
+      [
+        0.6,
+        0.4,
+        0.4,
+        0.6
+      ],
+      [
+        0.6,
+        0.6,
+        0.4,
+        0.4
+      ],
+      [
+        0.6,
+        0.4,
+        0.6,
+        0.4
+      ],
+      [
+        0.6,
+        0.6,
+        0.6,
+        0.4
+      ],
+      [
+        0.6,
+        0.6,
+        0.6,
+        0.6
+      ],
+      [
+        0.4,
+        0.6,
+        0.6,
+        0.4
+      ],
+      [
+        0.4,
+        0.6,
+        0.6,
+        0.6
+      ],
+      [
+        0.6,
+        0.6,
+        0.6,
+        0.4
+      ],
+      [
+        0.6,
+        0.4,
+        0.4,
+        0.6
+      ]
+    ],
+    "gamma_minus": [
+      [
+        0.4,
+        0.6,
+        0.6,
+        0.6
+      ],
+      [
+        0.6,
+        0.6,
+        0.6,
+        0.6
+      ],
+      [
+        0.4,
+        0.6,
+        0.4,
+        0.4
+      ],
+      [
+        0.4,
+        0.6,
+        0.6,
+        0.4
+      ],
+      [
+        0.4,
+        0.4,
+        0.6,
+        0.6
+      ],
+      [
+        0.4,
+        0.6,
+        0.4,
+        0.6
+      ],
+      [
+        0.4,
+        0.4,
+        0.4,
+        0.6
+      ],
+      [
+        0.4,
+        0.4,
+        0.4,
+        0.4
+      ],
+      [
+        0.6,
+        0.4,
+        0.4,
+        0.6
+      ],
+      [
+        0.6,
+        0.4,
+        0.4,
+        0.4
+      ],
+      [
+        0.4,
+        0.4,
+        0.4,
+        0.6
+      ],
+      [
+        0.4,
+        0.6,
+        0.6,
+        0.4
+      ]
+    ],
+    "per_source": [
+      {
+        "source": "koala",
+        "R": 3.5190479968269996,
+        "U": 1.5207463655112037,
+        "S": 0.8782016421533875,
+        "sigma_null_seed_pair": 0.0,
+        "e0_norm": 1.4305107593536377,
+        "target_response_norm_mean": 1.6108892801294858,
+        "offtarget_response_norm_mean": 1.0745930287596033
+      },
+      {
+        "source": "dog-agility",
+        "R": 2.0303806732999754,
+        "U": 2.77202853075355,
+        "S": 0.8275366466140439,
+        "sigma_null_seed_pair": 0.0,
+        "e0_norm": 1.3990352153778076,
+        "target_response_norm_mean": 1.2373603549100411,
+        "offtarget_response_norm_mean": 1.3643308591813756
+      },
+      {
+        "source": "elephant",
+        "R": 5.8813871103764725,
+        "U": 2.243252641674844,
+        "S": 0.47091617929386054,
+        "sigma_null_seed_pair": 0.0,
+        "e0_norm": 1.3992984294891357,
+        "target_response_norm_mean": 1.936641775147079,
+        "offtarget_response_norm_mean": 1.284077560210039
+      }
+    ],
+    "sigma_probe": 0.0,
+    "noise_floor_definition": "RMS target-DINO embedding difference between duplicate same-anchor null-path runs with identical seed, divided by sqrt(2)",
+    "regime": "Persistent",
+    "R_lo": 2.0303806732999754,
+    "R_hi": 5.093940739193315,
+    "S_lo": 0.47091617929386054,
+    "S_hi": 0.8613133103069396,
+    "h": 0.0,
+    "reason": "reachable and early alignment positive at the lower bound",
+    "seconds": 7426.7797363474965
+  },
+  "candidate": {
+    "name": "micro-skip K=1",
+    "gamma": [
+      0.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "alpha_bar": null
+  },
+  "guard": {
+    "deploy": false,
+    "reason": "calibration upper bound exceeds the margin",
+    "rows": [
+      {
+        "source": "bear",
+        "native": {
+          "anchor_lpips": 0.6707744598388672,
+          "dino_cosine": 0.5688438415527344,
+          "motion_magnitude": 1.044142248108983,
+          "frame_leakage": 0.0
+        },
+        "candidate": {
+          "anchor_lpips": 0.6037951707839966,
+          "dino_cosine": 0.6599986553192139,
+          "motion_magnitude": 0.49299204737568897,
+          "frame_leakage": 0.0
+        },
+        "delta_lpips": -0.0669792890548706
+      },
+      {
+        "source": "horsejump-low",
+        "native": {
+          "anchor_lpips": 0.42198413610458374,
+          "dino_cosine": 0.8529421091079712,
+          "motion_magnitude": 0.7369006817849973,
+          "frame_leakage": 0.0
+        },
+        "candidate": {
+          "anchor_lpips": 0.518416166305542,
+          "dino_cosine": 0.8254143595695496,
+          "motion_magnitude": 0.4722280967980623,
+          "frame_leakage": 0.0
+        },
+        "delta_lpips": 0.09643203020095825
+      },
+      {
+        "source": "dogs-scale",
+        "native": {
+          "anchor_lpips": 0.3366035223007202,
+          "dino_cosine": 0.8068681955337524,
+          "motion_magnitude": 0.9255215185694396,
+          "frame_leakage": 0.0
+        },
+        "candidate": {
+          "anchor_lpips": 0.2557980716228485,
+          "dino_cosine": 0.8927198052406311,
+          "motion_magnitude": 0.8008585112790266,
+          "frame_leakage": 0.0
+        },
+        "delta_lpips": -0.0808054506778717
+      }
+    ],
+    "upper_bound": 0.0419615904490153,
+    "delta_NI": 0.0,
+    "n_sources": 3,
+    "seconds": 1507.6902583539486
+  },
+  "heldout": {
+    "rows": [
+      {
+        "source": "rhino",
+        "native": {
+          "anchor_lpips": 0.4604897201061249,
+          "dino_cosine": 0.7282933592796326,
+          "motion_magnitude": 0.9078567546481887,
+          "frame_leakage": 0.0
+        },
+        "candidate_diagnostic": {
+          "anchor_lpips": 0.3943753242492676,
+          "dino_cosine": 0.817045271396637,
+          "motion_magnitude": 0.6921966436008612,
+          "frame_leakage": 0.0
+        },
+        "delta_lpips_candidate_minus_native": -0.0661143958568573,
+        "delta_dino_candidate_minus_native": 0.0887519121170044,
+        "candidate_is_deployed": false,
+        "deployed_arm": "Native-Full"
+      },
+      {
+        "source": "mallard-fly",
+        "native": {
+          "anchor_lpips": 0.5728643536567688,
+          "dino_cosine": 0.5644484758377075,
+          "motion_magnitude": 0.45529736081759137,
+          "frame_leakage": 0.0
+        },
+        "candidate_diagnostic": {
+          "anchor_lpips": 0.5796462297439575,
+          "dino_cosine": 0.5420210361480713,
+          "motion_magnitude": 0.44692970408747595,
+          "frame_leakage": 0.0
+        },
+        "delta_lpips_candidate_minus_native": 0.006781876087188721,
+        "delta_dino_candidate_minus_native": -0.02242743968963623,
+        "candidate_is_deployed": false,
+        "deployed_arm": "Native-Full"
+      }
+    ],
+    "seconds": 1003.5567859783769
+  },
+  "timing": {
+    "total_seconds": 10101.262969497591,
+    "generation_count": 40,
+    "mean_generation_seconds": 246.7435123746749,
+    "sd_generation_seconds": 2.138544367825019,
+    "peak_allocated_bytes": 14585469952,
+    "peak_reserved_bytes": 16802381824
+  },
+  "runs": [
+    {
+      "run_id": "koala_null_primary_seed123",
+      "source": "koala",
+      "seed": 123,
+      "seconds": 235.01352162100375,
+      "peak_allocated_bytes": 14585469952,
+      "peak_reserved_bytes": 16802381824,
+      "frame_shape": [
+        49,
+        480,
+        720,
+        3
+      ],
+      "frames_sha256": "068eb48a0f5f3e61b312ddb9f0c703cbfd839c4d46f79113267e65b398e63054",
+      "gamma_sha256": "2ea9ab9198d1638007400cd2c3bef1cc745b864b76011a0e1bc52180ac6452d4",
+      "gamma_min": 0.0,
+      "gamma_max": 0.0,
+      "transformer_calls": 12,
+      "prepare_latents_calls": 1
+    },
+    {
+      "run_id": "koala_null_repeat_seed123",
+      "source": "koala",
+      "seed": 123,
+      "seconds": 247.0456225760281,
+      "peak_allocated_bytes": 14585469952,
+      "peak_reserved_bytes": 16802381824,
+      "frame_shape": [
+        49,
+        480,
+        720,
+        3
+      ],
+      "frames_sha256": "068eb48a0f5f3e61b312ddb9f0c703cbfd839c4d46f79113267e65b398e63054",
+      "gamma_sha256": "2ea9ab9198d1638007400cd2c3bef1cc745b864b76011a0e1bc52180ac6452d4",
+      "gamma_min": 0.0,
+      "gamma_max": 0.0,
+      "transformer_calls": 12,
+      "prepare_latents_calls": 1
+    },
+    {
+      "run_id": "koala_probe00_plus",
+      "source": "koala",
+      "seed": 123,
+      "seconds": 247.8323921058327,
+      "peak_allocated_bytes": 14585469952,
+      "peak_reserved_bytes": 16802381824,
+      "frame_shape": [
+        49,
+        480,
+        720,
+        3
+      ],
+      "frames_sha256": "82d992e3f8507274103a9f17f18a453b067c1988ae1436adc20ab5589a866f67",
+      "gamma_sha256": "5132d2299e08c2858f3d45eb0f4fe14b7bf65a9125607e5f30185404ff453669",
+      "gamma_min": 0.4,
+      "gamma_max": 0.6,
+      "transformer_calls": 12,
+      "prepare_latents_calls": 1
+    },
+    {
+      "run_id": "koala_probe00_minus",
+      "source": "koala",
+      "seed": 123,
+      "seconds": 247.2470687944442,
+      "peak_allocated_bytes": 14585469952,
+      "peak_reserved_bytes": 16802381824,
+      "frame_shape": [
+        49,
+        480,
+        720,
+        3
+      ],
+      "frames_sha256": "456d7d267eb5ee0658c42f7bb2a80025cf93daecc370c0202c5d34a82ffac294",
+      "gamma_sha256": "78fa77bbc697ea86fa3404653a274138abef0c6babbae16daa952860669753cb",
+      "gamma_min": 0.4,
+      "gamma_max": 0.6,
+      "transformer_calls": 12,
+      "prepare_latents_calls": 1
+    },
+    {
+      "run_id": "koala_probe01_plus",
+      "source": "koala",
+      "seed": 123,
+      "seconds": 245.94290876947343,
+      "peak_allocated_bytes": 14585469952,
+      "peak_reserved_bytes": 16802381824,
+      "frame_shape": [
+        49,
+        480,
+        720,
+        3
+      ],
+      "frames_sha256": "2374034af43aac573f9c2360f64ce4ca000d83d6930676aa04139177d032275c",
+      "gamma_sha256": "d877bb22d08e1485ff04a466011f39c0b7ddb9634cb23464adb10ad0d9a68d50",
+      "gamma_min": 0.4,
+      "gamma_max": 0.6,
+      "transformer_calls": 12,
+      "prepare_latents_calls": 1
+    },
+    {
+      "run_id": "koala_probe01_minus",
+      "source": "koala",
+      "seed": 123,
+      "seconds": 246.89292420074344,
+      "peak_allocated_bytes": 14585469952,
+      "peak_reserved_bytes": 16802381824,
+      "frame_shape": [
+        49,
+        480,
+        720,
+        3
+      ],
+      "frames_sha256": "125e42833fd5d80cdb54042527a74a9e55e39168d2bf31a608bd3b724311612d",
+      "gamma_sha256": "b927bcd40b9809ffb13c8ed305deff003962734ceeedcae6a984dea79efb95c1",
+      "gamma_min": 0.4,
+      "gamma_max": 0.6,
+      "transformer_calls": 12,
+      "prepare_latents_calls": 1
+    },
+    {
+      "run_id": "koala_probe02_plus",
+      "source": "koala",
+      "seed": 123,
+      "seconds": 247.7408411744982,
+      "peak_allocated_bytes": 14585469952,
+      "peak_reserved_bytes": 16802381824,
+      "frame_shape": [
+        49,
+        480,
+        720,
+        3
+      ],
+      "frames_sha256": "cfa42db51fd852b4a581b3086f677ceed886c0ca61b38efbb199e2bdb1ca593e",
+      "gamma_sha256": "9b27487bb7493215be52914611b3ff10cf8e259f45e84812b8bacd2a7c7c6d86",
+      "gamma_min": 0.4,
+      "gamma_max": 0.6,
+      "transformer_calls": 12,
+      "prepare_latents_calls": 1
+    },
+    {
+      "run_id": "koala_probe02_minus",
+      "source": "koala",
+      "seed": 123,
+      "seconds": 248.60647576116025,
+      "peak_allocated_bytes": 14585469952,
+      "peak_reserved_bytes": 16802381824,
+      "frame_shape": [
+        49,
+        480,
+        720,
+        3
+      ],
+      "frames_sha256": "b2cc63c6988eeeecc54dd6da8eb37c564a6798a85f49523072100c75f2489230",
+      "gamma_sha256": "93c89f50a22c422d0726ab66e443531eaee553babfa5a3550f445ff7de396437",
+      "gamma_min": 0.4,
+      "gamma_max": 0.6,
+      "transformer_calls": 12,
+      "prepare_latents_calls": 1
+    },
+    {
+      "run_id": "koala_probe03_plus",
+      "source": "koala",
+      "seed": 123,
+      "seconds": 247.33033413812518,
+      "peak_allocated_bytes": 14585469952,
+      "peak_reserved_bytes": 16802381824,
+      "frame_shape": [
+        49,
+        480,
+        720,
+        3
+      ],
+      "frames_sha256": "0cf3d370280dc18222c57583d1744f73d48ce25cb91581da9c18e376754a67f9",
+      "gamma_sha256": "78dc3e7468e41959c95177465b59cec8cc367d240f8bf3ef76dd04757f3b6340",
+      "gamma_min": 0.4,
+      "gamma_max": 0.6,
+      "transformer_calls": 12,
+      "prepare_latents_calls": 1
+    },
+    {
+      "run_id": "koala_probe03_minus",
+      "source": "koala",
+      "seed": 123,
+      "seconds": 247.66849112324417,
+      "peak_allocated_bytes": 14585469952,
+      "peak_reserved_bytes": 16802381824,
+      "frame_shape": [
+        49,
+        480,
+        720,
+        3
+      ],
+      "frames_sha256": "7adb7459ded3ac3a1b6032f4e8de095d58064731aa992d15f7a0123404969303",
+      "gamma_sha256": "e8f23ad9b14743bb619072226f91a4e8963b085992db8729fdbddc30a738f2a3",
+      "gamma_min": 0.4,
+      "gamma_max": 0.6,
+      "transformer_calls": 12,
+      "prepare_latents_calls": 1
+    },
+    {
+      "run_id": "dog-agility_null_primary_seed123",
+      "source": "dog-agility",
+      "seed": 123,
+      "seconds": 246.6340020094067,
+      "peak_allocated_bytes": 14585469952,
+      "peak_reserved_bytes": 16802381824,
+      "frame_shape": [
+        49,
+        480,
+        720,
+        3
+      ],
+      "frames_sha256": "068eb48a0f5f3e61b312ddb9f0c703cbfd839c4d46f79113267e65b398e63054",
+      "gamma_sha256": "2ea9ab9198d1638007400cd2c3bef1cc745b864b76011a0e1bc52180ac6452d4",
+      "gamma_min": 0.0,
+      "gamma_max": 0.0,
+      "transformer_calls": 12,
+      "prepare_latents_calls": 1
+    },
+    {
+      "run_id": "dog-agility_null_repeat_seed123",
+      "source": "dog-agility",
+      "seed": 123,
+      "seconds": 246.370131932199,
+      "peak_allocated_bytes": 14585469952,
+      "peak_reserved_bytes": 16802381824,
+      "frame_shape": [
+        49,
+        480,
+        720,
+        3
+      ],
+      "frames_sha256": "068eb48a0f5f3e61b312ddb9f0c703cbfd839c4d46f79113267e65b398e63054",
+      "gamma_sha256": "2ea9ab9198d1638007400cd2c3bef1cc745b864b76011a0e1bc52180ac6452d4",
+      "gamma_min": 0.0,
+      "gamma_max": 0.0,
+      "transformer_calls": 12,
+      "prepare_latents_calls": 1
+    },
+    {
+      "run_id": "dog-agility_probe00_plus",
+      "source": "dog-agility",
+      "seed": 123,
+      "seconds": 246.05714902095497,
+      "peak_allocated_bytes": 14585469952,
+      "peak_reserved_bytes": 16802381824,
+      "frame_shape": [
+        49,
+        480,
+        720,
+        3
+      ],
+      "frames_sha256": "20b51e9316480582ec70125d301bcfd3d6280938c0686268e65793b4c44d9334",
+      "gamma_sha256": "5132d2299e08c2858f3d45eb0f4fe14b7bf65a9125607e5f30185404ff453669",
+      "gamma_min": 0.4,
+      "gamma_max": 0.6,
+      "transformer_calls": 12,
+      "prepare_latents_calls": 1
+    },
+    {
+      "run_id": "dog-agility_probe00_minus",
+      "source": "dog-agility",
+      "seed": 123,
+      "seconds": 246.3299643099308,
+      "peak_allocated_bytes": 14585469952,
+      "peak_reserved_bytes": 16802381824,
+      "frame_shape": [
+        49,
+        480,
+        720,
+        3
+      ],
+      "frames_sha256": "cfb17cb86dbf8453bdf54719c27c64b739aaf42f89af9cfbdaf63f731dbfebe2",
+      "gamma_sha256": "78fa77bbc697ea86fa3404653a274138abef0c6babbae16daa952860669753cb",
+      "gamma_min": 0.4,
+      "gamma_max": 0.6,
+      "transformer_calls": 12,
+      "prepare_latents_calls": 1
+    },
+    {
+      "run_id": "dog-agility_probe01_plus",
+      "source": "dog-agility",
+      "seed": 123,
+      "seconds": 247.7746841236949,
+      "peak_allocated_bytes": 14585469952,
+      "peak_reserved_bytes": 16802381824,
+      "frame_shape": [
+        49,
+        480,
+        720,
+        3
+      ],
+      "frames_sha256": "b1c39dbe7f596fdc824d6c0b5360815e8faf58a5bdff07e85350cf7f346ceb65",
+      "gamma_sha256": "d877bb22d08e1485ff04a466011f39c0b7ddb9634cb23464adb10ad0d9a68d50",
+      "gamma_min": 0.4,
+      "gamma_max": 0.6,
+      "transformer_calls": 12,
+      "prepare_latents_calls": 1
+    },
+    {
+      "run_id": "dog-agility_probe01_minus",
+      "source": "dog-agility",
+      "seed": 123,
+      "seconds": 248.41372692212462,
+      "peak_allocated_bytes": 14585469952,
+      "peak_reserved_bytes": 16802381824,
+      "frame_shape": [
+        49,
+        480,
+        720,
+        3
+      ],
+      "frames_sha256": "c97f8d726fb605ea9c997bf244891ee04a819febfbaa55fc09a22496f3264611",
+      "gamma_sha256": "b927bcd40b9809ffb13c8ed305deff003962734ceeedcae6a984dea79efb95c1",
+      "gamma_min": 0.4,
+      "gamma_max": 0.6,
+      "transformer_calls": 12,
+      "prepare_latents_calls": 1
+    },
+    {
+      "run_id": "dog-agility_probe02_plus",
+      "source": "dog-agility",
+      "seed": 123,
+      "seconds": 247.17306899651885,
+      "peak_allocated_bytes": 14585469952,
+      "peak_reserved_bytes": 16802381824,
+      "frame_shape": [
+        49,
+        480,
+        720,
+        3
+      ],
+      "frames_sha256": "e7eff14d9c4497b91d22e48907e324afeba543537ef889c009c6431ed634b21b",
+      "gamma_sha256": "9b27487bb7493215be52914611b3ff10cf8e259f45e84812b8bacd2a7c7c6d86",
+      "gamma_min": 0.4,
+      "gamma_max": 0.6,
+      "transformer_calls": 12,
+      "prepare_latents_calls": 1
+    },
+    {
+      "run_id": "dog-agility_probe02_minus",
+      "source": "dog-agility",
+      "seed": 123,
+      "seconds": 246.8285104688257,
+      "peak_allocated_bytes": 14585469952,
+      "peak_reserved_bytes": 16802381824,
+      "frame_shape": [
+        49,
+        480,
+        720,
+        3
+      ],
+      "frames_sha256": "a69d7869a067b09a14b94fbd45c8d9209b8ed581062ebc82569fcef5e68c713d",
+      "gamma_sha256": "93c89f50a22c422d0726ab66e443531eaee553babfa5a3550f445ff7de396437",
+      "gamma_min": 0.4,
+      "gamma_max": 0.6,
+      "transformer_calls": 12,
+      "prepare_latents_calls": 1
+    },
+    {
+      "run_id": "dog-agility_probe03_plus",
+      "source": "dog-agility",
+      "seed": 123,
+      "seconds": 246.0934631563723,
+      "peak_allocated_bytes": 14585469952,
+      "peak_reserved_bytes": 16802381824,
+      "frame_shape": [
+        49,
+        480,
+        720,
+        3
+      ],
+      "frames_sha256": "94a979aad72fb55c47ee9b584e8e30e1192838af8e172d0b6b55db245a371502",
+      "gamma_sha256": "78dc3e7468e41959c95177465b59cec8cc367d240f8bf3ef76dd04757f3b6340",
+      "gamma_min": 0.4,
+      "gamma_max": 0.6,
+      "transformer_calls": 12,
+      "prepare_latents_calls": 1
+    },
+    {
+      "run_id": "dog-agility_probe03_minus",
+      "source": "dog-agility",
+      "seed": 123,
+      "seconds": 245.64961113594472,
+      "peak_allocated_bytes": 14585469952,
+      "peak_reserved_bytes": 16802381824,
+      "frame_shape": [
+        49,
+        480,
+        720,
+        3
+      ],
+      "frames_sha256": "36ace32c6d9755f29747d2c22c4216ffce0f4daba674991f9d84c53d4106b2eb",
+      "gamma_sha256": "e8f23ad9b14743bb619072226f91a4e8963b085992db8729fdbddc30a738f2a3",
+      "gamma_min": 0.4,
+      "gamma_max": 0.6,
+      "transformer_calls": 12,
+      "prepare_latents_calls": 1
+    },
+    {
+      "run_id": "elephant_null_primary_seed123",
+      "source": "elephant",
+      "seed": 123,
+      "seconds": 246.49756048247218,
+      "peak_allocated_bytes": 14585469952,
+      "peak_reserved_bytes": 16802381824,
+      "frame_shape": [
+        49,
+        480,
+        720,
+        3
+      ],
+      "frames_sha256": "068eb48a0f5f3e61b312ddb9f0c703cbfd839c4d46f79113267e65b398e63054",
+      "gamma_sha256": "2ea9ab9198d1638007400cd2c3bef1cc745b864b76011a0e1bc52180ac6452d4",
+      "gamma_min": 0.0,
+      "gamma_max": 0.0,
+      "transformer_calls": 12,
+      "prepare_latents_calls": 1
+    },
+    {
+      "run_id": "elephant_null_repeat_seed123",
+      "source": "elephant",
+      "seed": 123,
+      "seconds": 248.27248371578753,
+      "peak_allocated_bytes": 14585469952,
+      "peak_reserved_bytes": 16802381824,
+      "frame_shape": [
+        49,
+        480,
+        720,
+        3
+      ],
+      "frames_sha256": "068eb48a0f5f3e61b312ddb9f0c703cbfd839c4d46f79113267e65b398e63054",
+      "gamma_sha256": "2ea9ab9198d1638007400cd2c3bef1cc745b864b76011a0e1bc52180ac6452d4",
+      "gamma_min": 0.0,
+      "gamma_max": 0.0,
+      "transformer_calls": 12,
+      "prepare_latents_calls": 1
+    },
+    {
+      "run_id": "elephant_probe00_plus",
+      "source": "elephant",
+      "seed": 123,
+      "seconds": 248.41227490454912,
+      "peak_allocated_bytes": 14585469952,
+      "peak_reserved_bytes": 16802381824,
+      "frame_shape": [
+        49,
+        480,
+        720,
+        3
+      ],
+      "frames_sha256": "a84294320e8c888f15f490b61dd6c5b1422a6a9b6c0f85518805d0b2891f6315",
+      "gamma_sha256": "5132d2299e08c2858f3d45eb0f4fe14b7bf65a9125607e5f30185404ff453669",
+      "gamma_min": 0.4,
+      "gamma_max": 0.6,
+      "transformer_calls": 12,
+      "prepare_latents_calls": 1
+    },
+    {
+      "run_id": "elephant_probe00_minus",
+      "source": "elephant",
+      "seed": 123,
+      "seconds": 247.62953758612275,
+      "peak_allocated_bytes": 14585469952,
+      "peak_reserved_bytes": 16802381824,
+      "frame_shape": [
+        49,
+        480,
+        720,
+        3
+      ],
+      "frames_sha256": "e795d175e5e0cbb6b65e57c8c7ebef125e5483c1c7549e72372a69e826977b50",
+      "gamma_sha256": "78fa77bbc697ea86fa3404653a274138abef0c6babbae16daa952860669753cb",
+      "gamma_min": 0.4,
+      "gamma_max": 0.6,
+      "transformer_calls": 12,
+      "prepare_latents_calls": 1
+    },
+    {
+      "run_id": "elephant_probe01_plus",
+      "source": "elephant",
+      "seed": 123,
+      "seconds": 246.71911610476673,
+      "peak_allocated_bytes": 14585469952,
+      "peak_reserved_bytes": 16802381824,
+      "frame_shape": [
+        49,
+        480,
+        720,
+        3
+      ],
+      "frames_sha256": "be9e030875f7b8772cbd9f928f76eceaeedf3006792297143950e3004c09d249",
+      "gamma_sha256": "d877bb22d08e1485ff04a466011f39c0b7ddb9634cb23464adb10ad0d9a68d50",
+      "gamma_min": 0.4,
+      "gamma_max": 0.6,
+      "transformer_calls": 12,
+      "prepare_latents_calls": 1
+    },
+    {
+      "run_id": "elephant_probe01_minus",
+      "source": "elephant",
+      "seed": 123,
+      "seconds": 246.94188338518143,
+      "peak_allocated_bytes": 14585469952,
+      "peak_reserved_bytes": 16802381824,
+      "frame_shape": [
+        49,
+        480,
+        720,
+        3
+      ],
+      "frames_sha256": "68d8c54e2a97099785b20d16ca0824d3e6218ece1d624ca499771c41effaa3fa",
+      "gamma_sha256": "b927bcd40b9809ffb13c8ed305deff003962734ceeedcae6a984dea79efb95c1",
+      "gamma_min": 0.4,
+      "gamma_max": 0.6,
+      "transformer_calls": 12,
+      "prepare_latents_calls": 1
+    },
+    {
+      "run_id": "elephant_probe02_plus",
+      "source": "elephant",
+      "seed": 123,
+      "seconds": 245.63869014941156,
+      "peak_allocated_bytes": 14585469952,
+      "peak_reserved_bytes": 16802381824,
+      "frame_shape": [
+        49,
+        480,
+        720,
+        3
+      ],
+      "frames_sha256": "3f9f31c72876f93de2895dcfa7ab2f89a6cee28e808d8106a0c5ae185e8a4576",
+      "gamma_sha256": "9b27487bb7493215be52914611b3ff10cf8e259f45e84812b8bacd2a7c7c6d86",
+      "gamma_min": 0.4,
+      "gamma_max": 0.6,
+      "transformer_calls": 12,
+      "prepare_latents_calls": 1
+    },
+    {
+      "run_id": "elephant_probe02_minus",
+      "source": "elephant",
+      "seed": 123,
+      "seconds": 246.64967238157988,
+      "peak_allocated_bytes": 14585469952,
+      "peak_reserved_bytes": 16802381824,
+      "frame_shape": [
+        49,
+        480,
+        720,
+        3
+      ],
+      "frames_sha256": "1048f830b13a670099564a8a213fac21dcb73c0f2c5c6d0b95177ef65aa2be11",
+      "gamma_sha256": "93c89f50a22c422d0726ab66e443531eaee553babfa5a3550f445ff7de396437",
+      "gamma_min": 0.4,
+      "gamma_max": 0.6,
+      "transformer_calls": 12,
+      "prepare_latents_calls": 1
+    },
+    {
+      "run_id": "elephant_probe03_plus",
+      "source": "elephant",
+      "seed": 123,
+      "seconds": 248.35855399817228,
+      "peak_allocated_bytes": 14585469952,
+      "peak_reserved_bytes": 16802381824,
+      "frame_shape": [
+        49,
+        480,
+        720,
+        3
+      ],
+      "frames_sha256": "af431573feff094d1ff6e3a24256ff5b2f6e483d4281bffd727cfdd1ab9ffd2e",
+      "gamma_sha256": "78dc3e7468e41959c95177465b59cec8cc367d240f8bf3ef76dd04757f3b6340",
+      "gamma_min": 0.4,
+      "gamma_max": 0.6,
+      "transformer_calls": 12,
+      "prepare_latents_calls": 1
+    },
+    {
+      "run_id": "elephant_probe03_minus",
+      "source": "elephant",
+      "seed": 123,
+      "seconds": 248.64405496791005,
+      "peak_allocated_bytes": 14585469952,
+      "peak_reserved_bytes": 16802381824,
+      "frame_shape": [
+        49,
+        480,
+        720,
+        3
+      ],
+      "frames_sha256": "6a4db41b308e1d4c38caf75da98c4f818778ea5aa2b953a7308c62bf3738cf97",
+      "gamma_sha256": "e8f23ad9b14743bb619072226f91a4e8963b085992db8729fdbddc30a738f2a3",
+      "gamma_min": 0.4,
+      "gamma_max": 0.6,
+      "transformer_calls": 12,
+      "prepare_latents_calls": 1
+    },
+    {
+      "run_id": "bear_guard_native",
+      "source": "bear",
+      "seed": 123,
+      "seconds": 247.6675770971924,
+      "peak_allocated_bytes": 14576513536,
+      "peak_reserved_bytes": 16802381824,
+      "frame_shape": [
+        49,
+        480,
+        720,
+        3
+      ],
+      "frames_sha256": "5c65e5a1e875d4e382ece974f03aed9d7b89cd4af899760a61dc449cd42c0bdd",
+      "gamma_sha256": "cf966f1001f075103e2ad0cde70f9210aac46a0b382bea72d41d2ac724cf6f20",
+      "gamma_min": 1.0,
+      "gamma_max": 1.0,
+      "transformer_calls": 12,
+      "prepare_latents_calls": 1
+    },
+    {
+      "run_id": "bear_guard_candidate",
+      "source": "bear",
+      "seed": 123,
+      "seconds": 247.226109681651,
+      "peak_allocated_bytes": 14576344064,
+      "peak_reserved_bytes": 16802381824,
+      "frame_shape": [
+        49,
+        480,
+        720,
+        3
+      ],
+      "frames_sha256": "4a5e1bbf03b51fb176b646d93d2fe1fedf6e369b0611cf39e2be4b973b10ace5",
+      "gamma_sha256": "9e968f5444931b72378aba162bb06529bda79c809935d3de3c9f78770b69741b",
+      "gamma_min": 0.0,
+      "gamma_max": 1.0,
+      "transformer_calls": 12,
+      "prepare_latents_calls": 1
+    },
+    {
+      "run_id": "horsejump-low_guard_native",
+      "source": "horsejump-low",
+      "seed": 123,
+      "seconds": 245.03996518813074,
+      "peak_allocated_bytes": 14576513536,
+      "peak_reserved_bytes": 16802381824,
+      "frame_shape": [
+        49,
+        480,
+        720,
+        3
+      ],
+      "frames_sha256": "546d6ae4f628473dfa421f860820b4b828c37e61d3f465efb1f7ca9769a16928",
+      "gamma_sha256": "cf966f1001f075103e2ad0cde70f9210aac46a0b382bea72d41d2ac724cf6f20",
+      "gamma_min": 1.0,
+      "gamma_max": 1.0,
+      "transformer_calls": 12,
+      "prepare_latents_calls": 1
+    },
+    {
+      "run_id": "horsejump-low_guard_candidate",
+      "source": "horsejump-low",
+      "seed": 123,
+      "seconds": 246.40216333419085,
+      "peak_allocated_bytes": 14576344064,
+      "peak_reserved_bytes": 16802381824,
+      "frame_shape": [
+        49,
+        480,
+        720,
+        3
+      ],
+      "frames_sha256": "32ddb491850518cd91687824ddba4dc8d75addb80194d1f0f3c7401091014dfd",
+      "gamma_sha256": "9e968f5444931b72378aba162bb06529bda79c809935d3de3c9f78770b69741b",
+      "gamma_min": 0.0,
+      "gamma_max": 1.0,
+      "transformer_calls": 12,
+      "prepare_latents_calls": 1
+    },
+    {
+      "run_id": "dogs-scale_guard_native",
+      "source": "dogs-scale",
+      "seed": 123,
+      "seconds": 245.83589641936123,
+      "peak_allocated_bytes": 14576513536,
+      "peak_reserved_bytes": 16802381824,
+      "frame_shape": [
+        49,
+        480,
+        720,
+        3
+      ],
+      "frames_sha256": "186f6ad210b1649aba128085bc31a443f6551ed7154410a327953f162037d854",
+      "gamma_sha256": "cf966f1001f075103e2ad0cde70f9210aac46a0b382bea72d41d2ac724cf6f20",
+      "gamma_min": 1.0,
+      "gamma_max": 1.0,
+      "transformer_calls": 12,
+      "prepare_latents_calls": 1
+    },
+    {
+      "run_id": "dogs-scale_guard_candidate",
+      "source": "dogs-scale",
+      "seed": 123,
+      "seconds": 249.01715075224638,
+      "peak_allocated_bytes": 14576344064,
+      "peak_reserved_bytes": 16802381824,
+      "frame_shape": [
+        49,
+        480,
+        720,
+        3
+      ],
+      "frames_sha256": "b895a68499cbe9e0c82aeecb11379773b9cecb131bbcdde75a456537a5b20c8b",
+      "gamma_sha256": "9e968f5444931b72378aba162bb06529bda79c809935d3de3c9f78770b69741b",
+      "gamma_min": 0.0,
+      "gamma_max": 1.0,
+      "transformer_calls": 12,
+      "prepare_latents_calls": 1
+    },
+    {
+      "run_id": "rhino_heldout_native",
+      "source": "rhino",
+      "seed": 123,
+      "seconds": 247.3764863833785,
+      "peak_allocated_bytes": 14576513536,
+      "peak_reserved_bytes": 16802381824,
+      "frame_shape": [
+        49,
+        480,
+        720,
+        3
+      ],
+      "frames_sha256": "451c0f211ff8a10bcc0dcb8024fa44c8c3a27113a37e8e9cf48e17a3fc606963",
+      "gamma_sha256": "cf966f1001f075103e2ad0cde70f9210aac46a0b382bea72d41d2ac724cf6f20",
+      "gamma_min": 1.0,
+      "gamma_max": 1.0,
+      "transformer_calls": 12,
+      "prepare_latents_calls": 1
+    },
+    {
+      "run_id": "rhino_heldout_candidate_diagnostic",
+      "source": "rhino",
+      "seed": 123,
+      "seconds": 247.34482164867222,
+      "peak_allocated_bytes": 14576344064,
+      "peak_reserved_bytes": 16802381824,
+      "frame_shape": [
+        49,
+        480,
+        720,
+        3
+      ],
+      "frames_sha256": "03409f3ae216f4bcfeb432231640866c468f1111741fbcf6bd994bc70ea70ac5",
+      "gamma_sha256": "9e968f5444931b72378aba162bb06529bda79c809935d3de3c9f78770b69741b",
+      "gamma_min": 0.0,
+      "gamma_max": 1.0,
+      "transformer_calls": 12,
+      "prepare_latents_calls": 1
+    },
+    {
+      "run_id": "mallard-fly_heldout_native",
+      "source": "mallard-fly",
+      "seed": 123,
+      "seconds": 245.73024779744446,
+      "peak_allocated_bytes": 14576513536,
+      "peak_reserved_bytes": 16802381824,
+      "frame_shape": [
+        49,
+        480,
+        720,
+        3
+      ],
+      "frames_sha256": "51408c9b3e273a4148539daa8b022990ab18de6119810b28443d9e4b92b92b9c",
+      "gamma_sha256": "cf966f1001f075103e2ad0cde70f9210aac46a0b382bea72d41d2ac724cf6f20",
+      "gamma_min": 1.0,
+      "gamma_max": 1.0,
+      "transformer_calls": 12,
+      "prepare_latents_calls": 1
+    },
+    {
+      "run_id": "mallard-fly_heldout_candidate_diagnostic",
+      "source": "mallard-fly",
+      "seed": 123,
+      "seconds": 245.69135666824877,
+      "peak_allocated_bytes": 14576344064,
+      "peak_reserved_bytes": 16802381824,
+      "frame_shape": [
+        49,
+        480,
+        720,
+        3
+      ],
+      "frames_sha256": "d833e103451b6539a1b96a338b36780b9cda8949e0ec3de650b1369a9c41a3fc",
+      "gamma_sha256": "9e968f5444931b72378aba162bb06529bda79c809935d3de3c9f78770b69741b",
+      "gamma_min": 0.0,
+      "gamma_max": 1.0,
+      "transformer_calls": 12,
+      "prepare_latents_calls": 1
+    }
+  ],
+  "limitations": [
+    "three probe sources and three independent guard sources; only two held-out DAVIS sources",
+    "descriptive small-n study; no confirmatory significance claim",
+    "DINOv2 features estimate the response operator; LPIPS-Alex is the guard metric",
+    "null-path seed-variation floor is an operational noise estimate, not a calibrated population variance",
+    "gamma=1 is the relocated interior reference, not the stock first-frame I2V endpoint"
+  ],
+  "release_note": {
+    "original_e2e_results_sha256": "d968eb66a3b0c65730d97ed2e56b92d22c55ec8bcdd7ce3a6e602c2eb7d7c6b9",
+    "sanitization": "The local model path was replaced with its model name; no raw frames are included."
+  }
+}

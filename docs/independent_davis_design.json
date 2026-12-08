@@ -1,0 +1,109 @@
+{
+  "archive": "DAVIS-2017-trainval-480p.zip",
+  "validation_list_sha256": "0d88abafe3dcf142ca51c5a348ec3b98a47b93a8452aa41a8cb6da430fe9eb24",
+  "selection_salt": "TCE-3915-independent-20261207",
+  "excluded_scenes": [
+    "bike-packing",
+    "blackswan",
+    "boat",
+    "bus",
+    "camel",
+    "car-roundabout",
+    "car-shadow",
+    "cows",
+    "lucia"
+  ],
+  "partitions": {
+    "probe": [
+      "bmx-trees",
+      "dance-twirl",
+      "dogs-jump",
+      "libby"
+    ],
+    "calibration": [
+      "drift-chicane",
+      "goat",
+      "horsejump-high",
+      "kite-surf"
+    ],
+    "heldout": [
+      "pigs",
+      "gold-fish",
+      "judo",
+      "india"
+    ]
+  },
+  "references": {
+    "bmx-trees": {
+      "source_member": "DAVIS/JPEGImages/480p/bmx-trees/00000.jpg",
+      "jpeg_sha256": "64d01a321146130b47a751da835ff244b8065148e3a75763d4cc6e2287f2f47f",
+      "png_sha256": "5997fc86ac172472543dfb84f20cce71162700d9611380c862ecd6b162b617f3"
+    },
+    "dance-twirl": {
+      "source_member": "DAVIS/JPEGImages/480p/dance-twirl/00000.jpg",
+      "jpeg_sha256": "f708e1cfee79cc2e8855095b9e320ba0bb8d97d7887c9b1f7e8987d4c7035d2d",
+      "png_sha256": "a85e3e5bb188adbd6523c81537c3862fa4efb4748473bb6cc82f970f93b08780"
+    },
+    "dogs-jump": {
+      "source_member": "DAVIS/JPEGImages/480p/dogs-jump/00000.jpg",
+      "jpeg_sha256": "09b22b6d9a11d7fc49ed371766a0fa1185867da755bde04a43db2c80879ef5d1",
+      "png_sha256": "3e4693b662dfa1baba880225d883397152ecd49cabfe3b852d5be920d3479528"
+    },
+    "libby": {
+      "source_member": "DAVIS/JPEGImages/480p/libby/00000.jpg",
+      "jpeg_sha256": "d4ed4a951b896f2dbaf684cfda44c4d42ca17af471271e7321206d0f7ba8fbba",
+      "png_sha256": "8cc1df60bedb5e698ab48aba9f856c63caeaec3fa5852e76c0ef3cefa94ad88a"
+    },
+    "drift-chicane": {
+      "source_member": "DAVIS/JPEGImages/480p/drift-chicane/00000.jpg",
+      "jpeg_sha256": "86518a6d30aba22df5faad2d9b71d6f00eedd2822cd22278a91b144eb5e6f672",
+      "png_sha256": "2da49cadc9026ee81a8643c28e603f0ff4a3c5ceaff7280bbcac79123743198f"
+    },
+    "goat": {
+      "source_member": "DAVIS/JPEGImages/480p/goat/00000.jpg",
+      "jpeg_sha256": "b7ed4011423a63d0d6691ceb90e8e4146d35812fd19eb82385275757f8f443cf",
+      "png_sha256": "f1838426d666b2e9600b64c9785506ca6167cf7404d59e39223e61520011df9e"
+    },
+    "horsejump-high": {
+      "source_member": "DAVIS/JPEGImages/480p/horsejump-high/00000.jpg",
+      "jpeg_sha256": "e7e358cd7239446ea45db423acfb1bc59bcd658d72c424370caf1b1b9bc91ef0",
+      "png_sha256": "6e9d0f1a16f6dfd1e113db4ef7b29decf64abcd3c6c901645749a893f376bc08"
+    },
+    "kite-surf": {
+      "source_member": "DAVIS/JPEGImages/480p/kite-surf/00000.jpg",
+      "jpeg_sha256": "55aae260f1e3b2f83c0043c1217c745d71d5c8768e40cdcbaeedec83a8693d33",
+      "png_sha256": "a40a03bfc9d45f3a6b7dba9b23c0ac2c37b0bc0605252840de27a198bb15baeb"
+    },
+    "pigs": {
+      "source_member": "DAVIS/JPEGImages/480p/pigs/00000.jpg",
+      "jpeg_sha256": "72bd9943ae920f1d9749aae429b3a3ebb667e5262c077ff02a19d63d4be6786b",
+      "png_sha256": "ce0f26ceec8a53c5646e12ed0eae59ff433c646f3044599b962da2067cc4b6e0"
+    },
+    "gold-fish": {
+      "source_member": "DAVIS/JPEGImages/480p/gold-fish/00000.jpg",
+      "jpeg_sha256": "f8e3f04bc7427c6b0419368e70f789005fd468addb4c49b23fcc35e6cfab2120",
+      "png_sha256": "7979b18ee07789e631684b0456cf9ff059a3c887577dda5e1f944b3b0ff5398d"
+    },
+    "judo": {
+      "source_member": "DAVIS/JPEGImages/480p/judo/00000.jpg",
+      "jpeg_sha256": "42a089e65fe48ebf27a561c594484fa748929b5f9d6c0703927d5f135ce2a989",
+      "png_sha256": "6297dd03ddde594a02af092f9df727e4c59bb9107a1e9a2a61c79f6664a34273"
+    },
+    "india": {
+      "source_member": "DAVIS/JPEGImages/480p/india/00000.jpg",
+      "jpeg_sha256": "88cdab55a92c591b58a821bbd49f481ca0cf9f00d4dba16d9c45ed0397cb62e9",
+      "png_sha256": "fd537d7458496e55397b3bb79606aa855e99a11ddfa315b4506d7cf2b4dc3b40"
+    }
+  },
+  "fixed_protocol": {
+    "seed": 123,
+    "steps": 8,
+    "frames": 49,
+    "height": 480,
+    "width": 720,
+    "target_frame": 24,
+    "probe_pairs": 4,
+    "guidance": 6.0,
+    "lpips_margin": 0.0
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "disposition": "probe_stage_abstention",
+  "selection_salt": "TCE-3915-independent-20261207",
+  "partitions": {
+    "probe": [
+      "bmx-trees",
+      "dance-twirl",
+      "dogs-jump",
+      "libby"
+    ],
+    "calibration": [
+      "drift-chicane",
+      "goat",
+      "horsejump-high",
+      "kite-surf"
+    ],
+    "heldout": [
+      "pigs",
+      "gold-fish",
+      "judo",
+      "india"
+    ]
+  },
+  "guard_source_deltas": {},
+  "heldout_native_lpips": {
+    "pigs": 0.630988359451294,
+    "gold-fish": 0.4114903211593628,
+    "judo": 0.2526470422744751,
+    "india": 0.4933728873729706
+  },
+  "heldout_source_deltas": {},
+  "average_holdout_lpips_delta": null,
+  "analysis_unit": "A DAVIS scene with one fixed seed. Probe, calibration and held-out scenes are disjoint.",
+  "metadata_note": "The executed runner inherited a limitations string naming the default 3/3/2 split. The frozen 4/4/4 split, reference hashes and inspected source-level records document the actual design.",
+  "audit": {
+    "runs": 44,
+    "decoded_saved_frames": 308,
+    "steps": 8,
+    "seed": 123,
+    "regime": "Uncertain",
+    "R_interval": [
+      1.962154232276424,
+      2.7264870639739978
+    ],
+    "S_interval": [
+      -0.8281797714263044,
+      0.03817418493871516
+    ],
+    "candidate": "abstain (Native-Full)",
+    "guard_executed": false,
+    "guard_upper_bound": null,
+    "deployed": false,
+    "heldout_lpips_deltas": [],
+    "timing": {
+      "total_seconds": 7868.119340268895,
+      "generation_count": 44,
+      "mean_generation_seconds": 173.23679221506146,
+      "sd_generation_seconds": 6.204618851491535,
+      "peak_allocated_bytes": 14585469952,
+      "peak_reserved_bytes": 16802381824
+    },
+    "positive_heldout_case": false,
+    "scope": "Recomputed classification and guard from logged source summaries and LPIPS pairs. Generation and encoder are not rerun."
+  }
+}

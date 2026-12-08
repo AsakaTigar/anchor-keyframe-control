@@ -1,0 +1,69 @@
+{
+  "disposition": "guard_veto",
+  "selection_salt": "TCE-3915-12step-animal-training-20261207",
+  "partitions": {
+    "probe": [
+      "koala",
+      "dog-agility",
+      "elephant"
+    ],
+    "calibration": [
+      "bear",
+      "horsejump-low",
+      "dogs-scale"
+    ],
+    "heldout": [
+      "rhino",
+      "mallard-fly"
+    ]
+  },
+  "guard_source_deltas": {
+    "bear": -0.0669792890548706,
+    "horsejump-low": 0.09643203020095825,
+    "dogs-scale": -0.0808054506778717
+  },
+  "heldout_native_lpips": {
+    "rhino": 0.4604897201061249,
+    "mallard-fly": 0.5728643536567688
+  },
+  "heldout_source_deltas": {
+    "rhino": -0.0661143958568573,
+    "mallard-fly": 0.006781876087188721
+  },
+  "average_holdout_lpips_delta": -0.02966625988483429,
+  "analysis_unit": "A DAVIS scene with one fixed seed. Probe, calibration and held-out scenes are disjoint.",
+  "metadata_note": "The executed 3/3/2 split matches the frozen source partitions and reference hashes.",
+  "audit": {
+    "runs": 40,
+    "decoded_saved_frames": 280,
+    "steps": 12,
+    "seed": 123,
+    "regime": "Persistent",
+    "R_interval": [
+      2.0303806732999754,
+      5.093940739193315
+    ],
+    "S_interval": [
+      0.47091617929386054,
+      0.8613133103069396
+    ],
+    "candidate": "micro-skip K=1",
+    "guard_executed": true,
+    "guard_upper_bound": 0.0419615904490153,
+    "deployed": false,
+    "heldout_lpips_deltas": [
+      -0.0661143958568573,
+      0.006781876087188721
+    ],
+    "timing": {
+      "total_seconds": 10101.262969497591,
+      "generation_count": 40,
+      "mean_generation_seconds": 246.7435123746749,
+      "sd_generation_seconds": 2.138544367825019,
+      "peak_allocated_bytes": 14585469952,
+      "peak_reserved_bytes": 16802381824
+    },
+    "positive_heldout_case": false,
+    "scope": "Recomputed classification and guard from logged source summaries and LPIPS pairs. Generation and encoder are not rerun."
+  }
+}
