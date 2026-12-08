@@ -1,0 +1,27 @@
+# Three-source guard calibration stress
+
+The one-sided BCa guard in `anchor/guard.py` compares an upper bound for the
+mean candidate-minus-native loss with a zero non-inferiority margin. A
+nominal 95% bound requires coverage; three calibration sources do not by
+themselves establish it.
+
+`python scripts/simulate_guard_small_sample.py` reproduces a synthetic
+stress test with 5,000 independent draws of three source differences from
+`N(0.01, 0.1²)`. The true mean is above the zero margin, so an upper bound at
+or below zero is a false pass. With the released BCa calculation, 10,000
+bootstrap resamples and fixed bootstrap seed 2027, 818/5,000 trials pass
+(16.36%; Wilson 95% Monte Carlo interval 15.36–17.41%). The first 100
+vectorized upper bounds agree exactly with the released scalar function.
+The simulation seed and full output are in
+[`guard_small_sample_simulation.json`](guard_small_sample_simulation.json).
+
+There is also an analytic lower bound in this example: all three draws are
+negative with probability `Phi(-0.1)^3 = 9.74%`. Every bootstrap resample of
+such a draw is negative, so its upper bound passes the zero margin even
+though the population mean is positive. `Phi` is the standard normal CDF.
+
+This is a synthetic calibration check, not an estimate of the failure rate
+on video data. It shows that a three-source guard outcome should be treated as
+a descriptive numerical decision, not a validated population certificate.
+Larger independent calibration and an explicit coverage assessment are needed.
+The experiment runners and guard algorithm are unchanged.

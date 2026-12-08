@@ -1,0 +1,20 @@
+{
+  "setting": "IID N(0.01,0.1^2) candidate-minus-native source differences",
+  "true_mean": 0.01,
+  "noninferiority_margin": 0.0,
+  "sources": 3,
+  "trials": 5000,
+  "simulation_seed": 20261208,
+  "bootstrap_seed": 2027,
+  "bootstrap_resamples": 10000,
+  "false_passes": 818,
+  "false_pass_rate": 0.1636,
+  "wilson_95_interval": [
+    0.15360568345341213,
+    0.17411082641522235
+  ],
+  "all_negative_trials": 463,
+  "analytic_false_pass_lower_bound": 0.0974453298048493,
+  "first_100_match_public_implementation_max_abs": 0.0,
+  "scope": "Synthetic calibration stress only; not an estimate for the real video-domain distribution."
+}
