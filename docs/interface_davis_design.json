@@ -1,0 +1,26 @@
+{
+  "steps": 12,
+  "skip": 4,
+  "frame": 24,
+  "frames": 49,
+  "seed": 123,
+  "dimensions": {
+    "concat": [
+      720,
+      480
+    ],
+    "mask": [
+      720,
+      480
+    ],
+    "token": [
+      704,
+      480
+    ]
+  },
+  "sources": {
+    "bmx-trees": "5997fc86ac172472543dfb84f20cce71162700d9611380c862ecd6b162b617f3",
+    "goat": "f1838426d666b2e9600b64c9785506ca6167cf7404d59e39223e61520011df9e"
+  },
+  "selection": "The first frozen probe source and the second frozen guard source in the independent DAVIS replication design, selected for the separate illustrative panel before running these schedules."
+}

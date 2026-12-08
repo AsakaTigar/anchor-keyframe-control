@@ -104,6 +104,11 @@ classifier and guard outcomes can be checked with
 `python scripts/audit_public_records.py`; these checks use logged source-level
 summaries rather than regenerating the videos.
 
+The matched qualitative comparison across the concat, mask and token
+interfaces has a separate generation entry point. See
+[the interface comparison protocol](docs/INTERFACE_COMPARISON.md) for the
+frozen DAVIS inputs, checkpoint revisions, generation settings and limitations.
+
 ## Repo layout
 
 ```

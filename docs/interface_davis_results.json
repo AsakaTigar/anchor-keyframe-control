@@ -1,0 +1,409 @@
+{
+  "scope": "Two fixed DAVIS sources; descriptive matched schedule pairs within each backbone.",
+  "design_file": "interface_davis_design.json",
+  "executed_runner_sha256": "d55c67cd870a092f21d2ad8654d5bc08187d549976a8262f2a8c407b3c6a4fb8",
+  "records": {
+    "concat": {
+      "model_id": "CogVideoX-5b-I2V",
+      "model_revision": null,
+      "source_record_sha256": "6d2cbd19cbc4ae70f37760aab183e75c3d59b66aa256dab8de40ac76eacd4f7d",
+      "torch": "2.10.0+cu128",
+      "diffusers": "0.35.2",
+      "gpu": "NVIDIA PG506-232",
+      "rows": [
+        {
+          "source": "bmx-trees",
+          "arm": "native",
+          "seconds": 85.36617318098433,
+          "gamma": [
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "frame_hashes": {
+            "0": "b166805baf394e70dca363c4343a5fb8750963fb05c011d631c6c5a3315d9214",
+            "8": "cebb5f207772ff1b3b0b0ca9bc17cab11ffaeed872b7ce3a9f1749dd37409a6a",
+            "16": "a531c3e8c69fe5b2012b3a33d8abd81c207890dfad0c6c70d40844d806b6ecf8",
+            "24": "5808180faac741276797f1f8d27e55c8436e297e6651e004e5c75823994701e2",
+            "32": "0c9f90c1a56eb3bd4832cb7aebfe600784bf074591e07d2f4588f2024aaeb1c3",
+            "40": "da35ee07ae99e8ac2c1ea1739892a0ea6c701de6abb9fc6b93d1db8cd7ed913d",
+            "48": "6dfba0296a4ff7782d7fbc6de99a5dfd5fdfe495166dc2f698ae3d8b336dabd5"
+          },
+          "video_pixel_sha256": "2a04adcde953b0d5f159f574f3096c8461e211f18313c3fa4972dde990d9591e",
+          "reference_sha256": "12c6d86446dd1b92dbd111a733856e14e8ecc6ed1a4e438b0ebc81e195b3a99b",
+          "lpips": 0.3332076668739319
+        },
+        {
+          "source": "bmx-trees",
+          "arm": "skip",
+          "seconds": 114.0728931860067,
+          "gamma": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "frame_hashes": {
+            "0": "2105fc714a1c730f5a7803e6ad83c6d2fd803a8327541e6ba0875545b47094d0",
+            "8": "1b530e4bcc948524b3a69cf32f56445a678239ffe68d84041708a3ee7ec56ea9",
+            "16": "342814fc637d85e8de179f4ff157e070edc129406c336f263e525e2ac81c88a2",
+            "24": "fbcd3805e40431e8dc11bad7a11bb43971957b48cc6e4183b54dd862159c76e3",
+            "32": "3ed615f58587f9757bbc663c798e880f7f68b9aae94bc13864d971da791db096",
+            "40": "925746e2dcb4d045ef34393a445a34d39a2d3379c303f8575e192f6eaf02b296",
+            "48": "84e7af4dbac20d9bafa28deeeb41c95ff0f4f41d2adbcef5d55e787dbe25ed4e"
+          },
+          "video_pixel_sha256": "14d95f9f9d92e56f21271d36ab3b80f44073e0ffdc18fe796e3612c90d9ded4a",
+          "reference_sha256": "12c6d86446dd1b92dbd111a733856e14e8ecc6ed1a4e438b0ebc81e195b3a99b",
+          "lpips": 0.21191176772117615
+        },
+        {
+          "source": "goat",
+          "arm": "native",
+          "seconds": 127.42840754520148,
+          "gamma": [
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "frame_hashes": {
+            "0": "766206a0b315a3a8623eb093abc8535535d74d9d934eb39e9bea96ea47885004",
+            "8": "2c812f099381da97e74ffacc1117783975b6fa17d83d8ce971c4eff11afd3a4b",
+            "16": "2cafa43398b742788ff2c4624d3d581f22ddcd2f6300e6da0b4b18eede4aa36c",
+            "24": "e7c9f9f0090648feca002faca0ffcf6dde9f30254adb1fb3ed5d83237f8aaaca",
+            "32": "4685a332efbd25b3912bb4ba9379eb0358c300994acb54f5ce1162fdc2199330",
+            "40": "a262f7462495aba86a9d8ac21fc39e2db74068141e4df8113a363147337aad02",
+            "48": "9d0aaa9ffdc43d5658d2c95ce6dac2b349dcb4d25c2d3a7e4ce9abc011bcaf2d"
+          },
+          "video_pixel_sha256": "9513f26ebc8d1c7bc1df15b4dc352404ff8ba0dde259559facd10df7f2b6aa3e",
+          "reference_sha256": "a44e57902195d1a8c47ac2baa1f1b8a9badf2a1215823df34721e93ed880b54f",
+          "lpips": 0.7103415727615356
+        },
+        {
+          "source": "goat",
+          "arm": "skip",
+          "seconds": 126.1585383771453,
+          "gamma": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "frame_hashes": {
+            "0": "c7901d7613ce29f67c274ff5f61eaa06678a93b9bdabb20ee3675d893345688c",
+            "8": "09503e75b6dba157959ba20330f21f6dbd9b015640c709f1a51048ca4517e51c",
+            "16": "04fc190df5315ed1d4cee7d4aaac5be6fe37754da319a69ca886ed1dc379abde",
+            "24": "e395ba2306f41a70fa7a76badd0a78f50138a5bdb31c52f3c5c403f1d5e2fd69",
+            "32": "4e2c51af97c96fadd36e5fdb95e25d8168f0b6cdb370319b7340f4056b70c41e",
+            "40": "fc1832d4c3f3f86c4c9e4551e45efedd9a35be94002bf5de0d410e680cfa88de",
+            "48": "3f5a8c78e6df32a88fcb24021d126e49d96f8f4356c091046bec210e5d168aa9"
+          },
+          "video_pixel_sha256": "55097159b4a0dc7e449c54549e12fe73aa9f39f49863b703bee623238500021d",
+          "reference_sha256": "a44e57902195d1a8c47ac2baa1f1b8a9badf2a1215823df34721e93ed880b54f",
+          "lpips": 0.44836267828941345
+        }
+      ]
+    },
+    "mask": {
+      "model_id": "Wan-AI/Wan2.1-VACE-1.3B-diffusers",
+      "model_revision": "ec4d2cb062b548996b179d493fdd05340de702a1",
+      "source_record_sha256": "33c6f1a14382371cedbfacf039b7b75ae1c3ef64a127cb105d70d8d228538d57",
+      "torch": "2.4.1+cu121",
+      "diffusers": "0.35.2",
+      "gpu": "Tesla V100-SXM2-32GB",
+      "rows": [
+        {
+          "source": "bmx-trees",
+          "arm": "native",
+          "seconds": 274.09510058909655,
+          "gamma": [
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "frame_hashes": {
+            "0": "6bf3dbf3286fa596ddea693888497709d94fdfa812e4865dd40b4da9d674db01",
+            "8": "33e0eb1ed89454e6a0679e3343da6ef8f3c0b0344117c0eeae47a27663cac973",
+            "16": "dbd5f551569c79251f729b5e7c7c566ee57c5be5b32d63ae48f0132af8c00101",
+            "24": "5b0b6d6445911bbf74b5342104bec54d6ad26b18c2adf73c52c8fc6fde3f1283",
+            "32": "a210d2451984be90a8d5e55d3b6325202148a08049612e36d46b1d3b189bdb80",
+            "40": "5ae93ba1c3e5e19db3b88caa4fdf08528c7be5c80480e644961e5e2b0e26e952",
+            "48": "8cccb93c92fa7ee9868d08f9f6c9e0ea9718b7634daaa1feacdf829a6df088cc"
+          },
+          "video_pixel_sha256": "b0c7d8bd40496d36a0e2b6694873ba9eb2737dae3128d1aa0b3dd67c20dafa9c",
+          "reference_sha256": "12c6d86446dd1b92dbd111a733856e14e8ecc6ed1a4e438b0ebc81e195b3a99b",
+          "lpips": 0.08671101927757263
+        },
+        {
+          "source": "bmx-trees",
+          "arm": "skip",
+          "seconds": 140.87572642974555,
+          "gamma": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "frame_hashes": {
+            "0": "d2b3af1cbc64138b6178740ee22b2415e0319a47f0f2b3dcf17c17a8b5acbd2c",
+            "8": "e388964d37df4300a4aaa6cc78eb26a1312dccc2be0809989bb4c2d2aa7460a5",
+            "16": "e3a5d9ed5941141e907df6871f1e5eb1e144e563a130c00469528514f159b096",
+            "24": "14276f7179c6cfc32a6c46c5d00186caedaee5e15fef38c55f6d5de6ea30baea",
+            "32": "9a5f56d7807a4dacd92591a7a18cee66513add6a0155b2246cf1e69a754af3de",
+            "40": "dfe92d83aa190f58e4975590d54174dd5ec11ef7438add93e3403de84f8de65c",
+            "48": "3193409d7ed979eecccdc99167f4a534935aa79686273e1f1a85a2013c385394"
+          },
+          "video_pixel_sha256": "55cb2c82fbaefc1523b65f50811a9d219cd1f03aed399791d867dd97d75d5f50",
+          "reference_sha256": "12c6d86446dd1b92dbd111a733856e14e8ecc6ed1a4e438b0ebc81e195b3a99b",
+          "lpips": 0.3198918104171753
+        },
+        {
+          "source": "goat",
+          "arm": "native",
+          "seconds": 140.72643223963678,
+          "gamma": [
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "frame_hashes": {
+            "0": "301a1436c09553c069a2de4608e0fd9b67400589b7b842fdbb57996df472f2b3",
+            "8": "f2d387c347070035d2dfe39490c7a4ea4b0d31bd8c77f1ffaa09698a870e37d0",
+            "16": "de5d3daf341a00ea33933eeb9412cea73b67442b1adfa0cfb9bc65a08f69ed34",
+            "24": "c3f46127750a11156a8115d3d233bf6645aabeb36eeccbb2c5fcc402be7eb3a8",
+            "32": "f7f262966928ce9cea8b183e3cbeda72d5614903c185f4c44f74ba599c9ace0d",
+            "40": "7a42a689c9f5f6f5ad21202ff09cb3fe866e01ea94a3d0048021aa643ef1e1dc",
+            "48": "25949cf6cb9fbf73684b5879415d93e69ea989f3224498be025a1ead6c447e9d"
+          },
+          "video_pixel_sha256": "b8a5f91f9fb35393d7e206ba91d6c786b46b343e3cf3eefc799f3efafd0af94d",
+          "reference_sha256": "a44e57902195d1a8c47ac2baa1f1b8a9badf2a1215823df34721e93ed880b54f",
+          "lpips": 0.1800699532032013
+        },
+        {
+          "source": "goat",
+          "arm": "skip",
+          "seconds": 141.0186264924705,
+          "gamma": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "frame_hashes": {
+            "0": "c44f80cba296af53e5ba40fb4aac571f72e72540f970d9aa365de7767222edfe",
+            "8": "10dacd71789c42f10b9fb61e036b1a1d7992bc2dd302209d1d6c77a3a9329d93",
+            "16": "059df8deaa118bc7d3f763ea873dc7259d369db566434f7953a0580270323e58",
+            "24": "dbbdffec671e804392a898fd6249043926c9a7b704e37b896110827b07036eff",
+            "32": "0135f9f32c547edaa9dc279d753dd48aef8fcb0aa44a0b3fcd357e353af973e9",
+            "40": "d9130c1e94f5f6c97c1c3f2e09ecf6c1ce783c08b054f880faba5d289da2bb12",
+            "48": "2083f6165c61e4e5ad27815ce388a56ad1b4397b17f6177800ab2ddc792dd0d6"
+          },
+          "video_pixel_sha256": "e2c3ac39475cb5f2431b7008f4c39f9fc32085297246e34356461d512fc0f1b9",
+          "reference_sha256": "a44e57902195d1a8c47ac2baa1f1b8a9badf2a1215823df34721e93ed880b54f",
+          "lpips": 0.4599502682685852
+        }
+      ]
+    },
+    "token": {
+      "model_id": "Lightricks/LTX-Video-0.9.5",
+      "model_revision": "e58e28c39631af4d1468ee57a853764e11c1d37e",
+      "source_record_sha256": "083bc33f2a22a775caa107faf27b6078dccf7107c209623ebac9ec773c819fa1",
+      "torch": "2.4.1+cu121",
+      "diffusers": "0.35.2",
+      "gpu": "Tesla V100-SXM2-32GB",
+      "rows": [
+        {
+          "source": "bmx-trees",
+          "arm": "native",
+          "seconds": 51.40193712152541,
+          "gamma": [
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "frame_hashes": {
+            "0": "1d2eff9a74ba29c164709146ccc015b5099667a9369092fd43f3415ceb00d8f4",
+            "8": "fe20ecbde89c501c3508e48f5584cc4951dacc38bbb097a57edf65d277656923",
+            "16": "21b338f2e67ef1c2ac3caae3975d462375c61c4caf87da0e2d4f58c64e19f5f4",
+            "24": "ca50098c191f647518454f78eea98556ce72c18c4ce1d9861f8ec836c07cd5c2",
+            "32": "027e3643be13d7916450df6ac6477615e7560406d3814831caa3bf8cc951bb26",
+            "40": "3400b88cce1ff4acebf587141fc9d5a43633812d5331e0fb7f310d3fb4df5723",
+            "48": "7db0945cfc44e165f927c01e7cd969d41673762bd4838ee0280f77b747843a83"
+          },
+          "video_pixel_sha256": "5d625c1fe515d59d5dc0e8b0c28b7dd596a3a49676a94a798030e7abe6a76a4f",
+          "reference_sha256": "20559487c26a437d4d5c404895e91e07d1947ae6156d56706dea74bd40120bb8",
+          "lpips": 0.16857554018497467
+        },
+        {
+          "source": "bmx-trees",
+          "arm": "skip",
+          "seconds": 19.61848782375455,
+          "gamma": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "frame_hashes": {
+            "0": "5a33abeb74b7d37a1e5ed351561116e385e445f202358cfe4ae8775319ea487f",
+            "8": "780fafe5474f58402e65cbaefe0de6aa7132f1d8e7921dde5d310c78197eb727",
+            "16": "1841b3c34cc7a1bc7d38d762436e1cd770cebf38740de374b598d51536bad0d5",
+            "24": "626d629dacbe224e7d9332ed33a4bd7c600d0e158dec825bd82c0baf97569843",
+            "32": "7b4c604700359616caa0bda435d513ecac54cf9cd1037b9378f57aaf7259faac",
+            "40": "2b93ba4e5dbad94e07080a3e8c4cb373ba06a5793f1f56f116c1425ef4858d64",
+            "48": "533de5abc9fc92eaa1d5815c0c5f0dba2519c6a4afefafa369fd41014a0215d9"
+          },
+          "video_pixel_sha256": "2d784e74f25ad607236c869dab94a4f24c11528398056e1480304d998a7f411b",
+          "reference_sha256": "20559487c26a437d4d5c404895e91e07d1947ae6156d56706dea74bd40120bb8",
+          "lpips": 0.3066023588180542
+        },
+        {
+          "source": "goat",
+          "arm": "native",
+          "seconds": 19.206895982846618,
+          "gamma": [
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "frame_hashes": {
+            "0": "db3b138f4d50c05ab1128aa1d55afe87144be14f4fabc8f7df43d3d7e1480555",
+            "8": "9c6a4a0e6d2c881adc8153a84f2c9ab52097360d621bb1c80091f3aab7497700",
+            "16": "876a8a7233d30d26da53b529792563e7a6ee2abed09bc570bcfa7cd5d7ef04bc",
+            "24": "e7fc59ccebdedcf15ca6176a09972dec32358e62b78ffd39710a431d7e0b7b7d",
+            "32": "a657008e2b62d24c440bd73a1b4357a5aabf33ab50e171453d6089c17d0b1a5e",
+            "40": "63571561b8c20a689c30af26dc8b705f68f0bee3ed2901711cb7dd2500c8b50f",
+            "48": "55388b37ddf568a4e77aa3902e6a9e9ab997f47163f771ac0bc4d98eecda841c"
+          },
+          "video_pixel_sha256": "e5179b479c977d55e4b4c87d46a78d80ccd11642b7574142a05215eb25f04232",
+          "reference_sha256": "bfd26010087a60a9ada736eb51bb8d13e45477a0be9d2649d329a1316c71f30a",
+          "lpips": 0.13564613461494446
+        },
+        {
+          "source": "goat",
+          "arm": "skip",
+          "seconds": 18.732487907633185,
+          "gamma": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "frame_hashes": {
+            "0": "0756b51f577795ba4f1437ab55da284c41a3d4e3e30425cc130d0edae64657a8",
+            "8": "63afec98da23ddf5383bc4d46797a1d5e85e352b0d90b2a0ffb745d1e0fb09fa",
+            "16": "b821031c06612fc0be992ce6ed16d1a026311868f25c07f12e5e124895291276",
+            "24": "68df83190746e91d0f8ece21f1afc286126f4850282949ae884dd591d460b6b7",
+            "32": "0e13aeba8c8e95e4d84dc1e34d75579652c3ba681c35b80797ecdcc06e261a75",
+            "40": "b21568e649f617a3b26d4b3aff32034615fce8728f507dbb1156e94bd23eefcd",
+            "48": "fe307ede46905e838be0de642e239d82fd50cc841a4606c9438cbabc9d44fa67"
+          },
+          "video_pixel_sha256": "6101b1418e332768929ab6a802bf4886ced7236854c34f2a83a7b24c16f09cd0",
+          "reference_sha256": "bfd26010087a60a9ada736eb51bb8d13e45477a0be9d2649d329a1316c71f30a",
+          "lpips": 0.32863661646842957
+        }
+      ]
+    }
+  }
+}

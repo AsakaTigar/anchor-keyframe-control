@@ -53,3 +53,17 @@ for stem in ('independent_davis', 'animal_12step'):
         assert not guard['deploy'] and not expected['audit']['guard_executed']
     assert len(result['runs']) == result['timing']['generation_count'] == expected['audit']['runs']
     print(stem, decision.regime.value, expected['disposition'])
+
+interface_design = json.loads((root / 'docs' / 'interface_davis_design.json').read_text(encoding='utf-8'))
+interface_records = json.loads((root / 'docs' / 'interface_davis_results.json').read_text(encoding='utf-8'))
+for interface, record in interface_records['records'].items():
+    rows = {(row['source'], row['arm']): row for row in record['rows']}
+    assert len(rows) == 2 * len(interface_design['sources'])
+    deltas = {}
+    for source in interface_design['sources']:
+        native, skip = rows[source, 'native'], rows[source, 'skip']
+        assert native['gamma'] == [1.] * interface_design['steps']
+        assert skip['gamma'] == ([0.] * interface_design['skip'] +
+                                 [1.] * (interface_design['steps'] - interface_design['skip']))
+        deltas[source] = skip['lpips'] - native['lpips']
+    print('interface_' + interface, 'skip-minus-native LPIPS', deltas)
