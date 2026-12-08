@@ -14,7 +14,7 @@ sys.path.insert(0, str(root))
 from anchor.classify import classify_regime
 from anchor.guard import guard_decision
 
-for stem in ('independent_davis', 'animal_12step'):
+for stem in ('independent_davis', 'animal_12step', 'animal_12step_seed42'):
     result = json.loads((root / 'docs' / (stem + '_results.json')).read_text(encoding='utf-8'))
     expected = json.loads((root / 'docs' / (stem + '_audit.json')).read_text(encoding='utf-8'))
     design = json.loads((root / 'docs' / (stem + '_design.json')).read_text(encoding='utf-8'))

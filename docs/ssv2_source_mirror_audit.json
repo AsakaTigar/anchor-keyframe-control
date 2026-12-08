@@ -1,0 +1,29 @@
+{
+  "derived_shard_sha256": "1fec26b950be7f0a18445ae2818b6601fa5130ed974e71f8f20b81f9562c99dc",
+  "split_archive_manifest_sha256": "b36930b573729e143c869f6d14aa19533add3db3d39a7997d0f9042170aace82",
+  "remote_comparison_sha256": "9b60ef0fca04fd8f0fa3887314bd2118591fc7ec7b89ceaef2539a7bc4912fb6",
+  "derived_repository": "zengxianyu/sthv2-frame-pairs",
+  "derived_revision": "2782b98e40258049d4bb7fe3a58d06b0509eb7e4",
+  "split_repository": "morpheushoc/something-something-v2",
+  "split_revision": "bc4a6e2b1c32e0b3608baf1d1a837b582f0057a8",
+  "records": [
+    {
+      "source": "sthv2_48037",
+      "bytes": 61760,
+      "video_sha256": "4c71de14eaae508800ca11da94e3b40ecfc6bbc649f4aa03d2ee1f05c555885f",
+      "reference_frame_sha256": "a2d05f70a4ae8d0cbd63e5686ba7dbddfcc8f165bbd4783a2cd6214824d5a3ae",
+      "copies_equal": true
+    },
+    {
+      "source": "sthv2_167388",
+      "bytes": 85249,
+      "video_sha256": "4ce3a27a62d2e9b9148f845a7e65a6a4fc65e5990040d9ef93adbaa13213f161",
+      "reference_frame_sha256": "89535d8ad656c88cb0046f89524ef8e1b81a479482f4acc2f3851cbfe535d031",
+      "copies_equal": true
+    }
+  ],
+  "verification_scope": "Two downloaded video copies were compared byte-for-byte locally. The 20 split parts were verified by the remote comparison run against its pinned manifest, not independently rehashed by this local audit.",
+  "provenance_limit": "Agreement between two hosted representations does not independently certify official dataset origin and does not reconstruct the historical per-run manifest.",
+  "published_manifest_sha256": "737e22b3fb3cf21757d1c342eda305d9d0f4d7620628c1825d18dab20a713803",
+  "manifest_format_note": "The published manifest is LF-normalized; split_archive_manifest_sha256 records the original local manifest bytes."
+}

@@ -1,0 +1,93 @@
+{
+  "archive": "DAVIS-2017-trainval-480p.zip",
+  "split": "DAVIS 2017 training",
+  "cohort": "animal-named sequences",
+  "eligibility": [
+    "bear",
+    "dog-agility",
+    "dog-gooses",
+    "dogs-scale",
+    "elephant",
+    "flamingo",
+    "horsejump-low",
+    "koala",
+    "mallard-fly",
+    "mallard-water",
+    "rhino",
+    "sheep",
+    "varanus-cage"
+  ],
+  "training_list_sha256": "d1276a73bdd6b37fd75266ae940de80347ce158fbbfa875151b61a3ba2249a8b",
+  "selection_salt": "TCE-3915-12step-animal-training-20261207",
+  "partitions": {
+    "probe": [
+      "koala",
+      "dog-agility",
+      "elephant"
+    ],
+    "calibration": [
+      "bear",
+      "horsejump-low",
+      "dogs-scale"
+    ],
+    "heldout": [
+      "rhino",
+      "mallard-fly"
+    ]
+  },
+  "references": {
+    "koala": {
+      "source_member": "DAVIS/JPEGImages/480p/koala/00000.jpg",
+      "jpeg_sha256": "69d3b9b4d97cb4aa2821c571853178a8f1b0242f88b1e3f10e1f62a401b38ce5",
+      "png_sha256": "34b987bef703164a087b4698cb63d38e8c4dd9889400f2b4b367789aa2288f6d"
+    },
+    "dog-agility": {
+      "source_member": "DAVIS/JPEGImages/480p/dog-agility/00000.jpg",
+      "jpeg_sha256": "6e4a434035014290210cabb222654459076acb5863933dee54728759e4f0e94f",
+      "png_sha256": "2875218d7d604f384ef3bb72a64c5e137d4d763985c0676a121ac07bce6ad8be"
+    },
+    "elephant": {
+      "source_member": "DAVIS/JPEGImages/480p/elephant/00000.jpg",
+      "jpeg_sha256": "90159e0a9d71df1348738eb6581b767494e0ceb2985872a6c5fc21deff02a613",
+      "png_sha256": "a9cb0fffd2dcd83971faf1933a620c13c7c4856af8ab2a77826679866a7faaa0"
+    },
+    "bear": {
+      "source_member": "DAVIS/JPEGImages/480p/bear/00000.jpg",
+      "jpeg_sha256": "ee09a661bee164751c0866c65680ab66067abfdecc14d1b1dea0eca8c0ce1b67",
+      "png_sha256": "c6e26301c34683297ae1e60e1d53d571e9e09fe29966e0a0ade1b81efcaf80fd"
+    },
+    "horsejump-low": {
+      "source_member": "DAVIS/JPEGImages/480p/horsejump-low/00000.jpg",
+      "jpeg_sha256": "0531cddc5105f438f6fce40fccb4f6c5d1a191ab50d623f15eae714d72fa838c",
+      "png_sha256": "0447802ed730eeeaba82bd37aa174c3f3fa3b304e2d0ae70fee67dab62d35d19"
+    },
+    "dogs-scale": {
+      "source_member": "DAVIS/JPEGImages/480p/dogs-scale/00000.jpg",
+      "jpeg_sha256": "601dffda0158d9cc39a9a8c9530f4ac966bfe0d40a6d15f9fb3a4f6f4d33f190",
+      "png_sha256": "18524bf61134abe43d7447f6184d1b8028427ba580000201043317b6b3c421f0"
+    },
+    "rhino": {
+      "source_member": "DAVIS/JPEGImages/480p/rhino/00000.jpg",
+      "jpeg_sha256": "ce7ced7a655a4b1c4fab220498f40eb3bd6762d5fcd826d617b1a6b1d3fe46e5",
+      "png_sha256": "1daa2de549388533629d6fd449d724df0d9de7d7d2ee338cb1aef382e3c61fe5"
+    },
+    "mallard-fly": {
+      "source_member": "DAVIS/JPEGImages/480p/mallard-fly/00000.jpg",
+      "jpeg_sha256": "b7b437979eb73a5d48b21ab817a7576c665a892831c2f93c9f55108e20179714",
+      "png_sha256": "d6641f7fcb28b419fe4caf11ca006a4bd7220b844b04db7e56ea06a1c75425dd"
+    }
+  },
+  "fixed_protocol": {
+    "seed": 42,
+    "steps": 12,
+    "frames": 49,
+    "height": 480,
+    "width": 720,
+    "target_frame": 24,
+    "probe_pairs": 4,
+    "guidance": 6.0,
+    "lpips_margin": 0.0
+  },
+  "replication_of_design_sha256": "e9b9b2e11f62f0d6213e1393e9e7fb39dcfd4bdb2882cee77782e9597d9ada7d",
+  "replication_note": "Second random-seed run, fixed before generation, of the same 3/3/2 source split and 12-step protocol. The sources are reused, so this is not a new source cohort. All earlier and current attempts must be reported, including abstentions and guard vetoes; no seed-based selection or post-hoc change to the zero-margin guard is permitted."
+}

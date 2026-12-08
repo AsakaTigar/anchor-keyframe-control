@@ -107,9 +107,16 @@ python scripts/run_interior_e2e.py \
   --heldout-sources rhino mallard-fly
 ```
 
-The original animal-panel probe selected micro-skip `K=1`; its zero-margin
+The seed-123 animal-panel probe selected micro-skip `K=1`; its zero-margin
 guard vetoed that candidate. Held-out candidate outputs were recorded as
-diagnostics after the veto. Neither run demonstrates a deployed non-native gain.
+diagnostics after the veto. A second run reused the same source split and
+changed the seed and null-repeat seed to 42. Its classifier was `Uncertain`
+and it abstained without running the guard. The two held-out sources were
+evaluated under Native-Full only. The second seed is not an independent source
+cohort. Neither seed establishes a deployed non-native gain. To run the second
+seed with the command above, change `--seed 123 --floor-seed 123` to
+`--seed 42 --floor-seed 42` and use a new output directory. Its frozen design,
+numeric records and audit are in `animal_12step_seed42_*.json`.
 The public JSON records retain the measured numerical arrays and source-level
 losses, while replacing the local model path with its model name. Their release
 notes record hashes of the original unsanitized result files. No frames or model

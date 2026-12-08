@@ -1,0 +1,61 @@
+{
+  "disposition": "probe_stage_abstention",
+  "cohort": "animal-named sequences",
+  "design_sha256": "c0d6ca926120f1af0df80ffc4b38cfcf5d0f43d7f24de0c3ad784b2ae8cd142d",
+  "selection_salt": "TCE-3915-12step-animal-training-20261207",
+  "partitions": {
+    "probe": [
+      "koala",
+      "dog-agility",
+      "elephant"
+    ],
+    "calibration": [
+      "bear",
+      "horsejump-low",
+      "dogs-scale"
+    ],
+    "heldout": [
+      "rhino",
+      "mallard-fly"
+    ]
+  },
+  "guard_source_deltas": {},
+  "heldout_native_lpips": {
+    "rhino": 0.4019204378128052,
+    "mallard-fly": 0.5237529277801514
+  },
+  "heldout_source_deltas": {},
+  "average_holdout_lpips_delta": null,
+  "analysis_unit": "One source at one fixed seed; probe, guard and held-out sources are disjoint.",
+  "coverage_scope": "A three-source guard result is a descriptive numerical decision; the nominal BCa population coverage has not been established.",
+  "audit": {
+    "runs": 32,
+    "decoded_saved_frames": 224,
+    "steps": 12,
+    "seed": 42,
+    "regime": "Uncertain",
+    "R_interval": [
+      2.201640691350157,
+      5.706084964708136
+    ],
+    "S_interval": [
+      -0.3476340183799025,
+      0.7800075437731064
+    ],
+    "candidate": "abstain (Native-Full)",
+    "guard_executed": false,
+    "guard_upper_bound": null,
+    "deployed": false,
+    "heldout_lpips_deltas": [],
+    "timing": {
+      "total_seconds": 6989.78963519074,
+      "generation_count": 32,
+      "mean_generation_seconds": 217.15124810952693,
+      "sd_generation_seconds": 0.6899501697868499,
+      "peak_allocated_bytes": 14585469952,
+      "peak_reserved_bytes": 16802381824
+    },
+    "positive_heldout_case": false,
+    "scope": "Recomputed classification and guard from logged source summaries and LPIPS pairs. Generation and encoder are not rerun."
+  }
+}

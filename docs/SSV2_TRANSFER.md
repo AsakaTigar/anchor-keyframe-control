@@ -33,6 +33,24 @@ python scripts/run_interface_examples.py --interface concat --model /models/CogV
 python scripts/verify_ssv2_lpips.py /runs/ssv2-pairs /runs/ssv2-lpips-recheck.json
 ```
 
+For a source-copy check, we downloaded the 20-part video archive hosted at
+[`morpheushoc/something-something-v2`](https://huggingface.co/datasets/morpheushoc/something-something-v2)
+at revision `bc4a6e2b1c32e0b3608baf1d1a837b582f0057a8`. Each part was
+verified against [`ssv2_archive_manifest.json`](ssv2_archive_manifest.json).
+The two selected `.webm` members matched their counterparts in the derived
+shard byte for byte; their hashes and the audit scope are recorded in
+[`ssv2_source_mirror_audit.json`](ssv2_source_mirror_audit.json). Given the
+separately obtained archive parts, the streaming comparison can be rerun:
+
+```bash
+python scripts/compare_ssv2_original_videos.py /data/ssv2-parts docs/ssv2_archive_manifest.json docs/ssv2_original_id_map.json /data/ssv2-verified-examples
+```
+
+The output directory must not already exist, and contains the two extracted
+private videos and a comparison report. Agreement between hosted copies does
+not independently establish official dataset origin or recover the missing
+historical source-level run records.
+
 The second command uses the upstream `lpips` package, checks the saved input
 and generated PNG hashes against that run's own `results.json`, and rescales
 the images through a separate torchvision/PIL preprocessing path. It records

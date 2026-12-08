@@ -1,0 +1,19 @@
+{
+  "manifest_sha256": "4cdb4d9261e05b3e87bafe2e5de9bfbc66158cd4913626b42803d2e48611f937",
+  "records": [
+    {
+      "sample_id": "sthv2_48037",
+      "original_video_id": "48037",
+      "shard": "shard_0000.tar",
+      "video_size_bytes": 61760,
+      "derived_video_sha256": "4c71de14eaae508800ca11da94e3b40ecfc6bbc649f4aa03d2ee1f05c555885f"
+    },
+    {
+      "sample_id": "sthv2_167388",
+      "original_video_id": "167388",
+      "shard": "shard_0000.tar",
+      "video_size_bytes": 85249,
+      "derived_video_sha256": "4ce3a27a62d2e9b9148f845a7e65a6a4fc65e5990040d9ef93adbaa13213f161"
+    }
+  ]
+}
