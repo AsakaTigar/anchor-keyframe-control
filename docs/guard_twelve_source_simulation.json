@@ -1,0 +1,16 @@
+{
+  "setting": "IID N(0.01,0.1^2) candidate-minus-native differences",
+  "sources": 12,
+  "trials": 5000,
+  "bootstrap_resamples": 10000,
+  "simulation_seed": 20261208,
+  "bootstrap_seed": 2027,
+  "false_passes": 183,
+  "false_pass_rate": 0.0366,
+  "wilson_95_interval": [
+    0.031740768074030964,
+    0.04217073808864799
+  ],
+  "first_100_match_public_implementation_max_abs": 2.0816681711721685e-17,
+  "scope": "Synthetic calibration stress for one distribution, not an error estimate on video data."
+}

@@ -20,6 +20,20 @@ negative with probability `Phi(-0.1)^3 = 9.74%`. Every bootstrap resample of
 such a draw is negative, so its upper bound passes the zero margin even
 though the population mean is positive. `Phi` is the standard normal CDF.
 
+The same synthetic model with 12 sources yielded 183/5,000 false passes
+(3.66%; Wilson 95% Monte Carlo interval 3.17–4.22%). The first 100 vectorized
+upper bounds match the scalar implementation within 2.1e-17. Reproduce this
+part with the following command; the output path must not already exist:
+
+```sh
+python scripts/simulate_guard_coverage.py --code . --sources 12 --output guard_n12_reproduced.json
+```
+
+The frozen output is in
+[`guard_twelve_source_simulation.json`](guard_twelve_source_simulation.json).
+The 12-source result covers only this particular distribution and effect size;
+it does not establish the guard's coverage for video data or other distributions.
+
 This is a synthetic calibration check, not an estimate of the failure rate
 on video data. It shows that a three-source guard outcome should be treated as
 a descriptive numerical decision, not a validated population certificate.
