@@ -146,7 +146,11 @@ def stability_bound(
     gamma_star_norm: float,
     mu: float,
 ) -> float:
-    """Theorem (calibration stability) right-hand side."""
+    """Calibration-stability bound for a positive-definite schedule Hessian.
+
+    ``mu`` is a lower bound on the Hessian's smallest eigenvalue. It is
+    independent of the second-difference penalty passed to ``ridge_operator``.
+    """
     denom = mu - delta_Q
     if denom <= 0:
         return float("inf")
