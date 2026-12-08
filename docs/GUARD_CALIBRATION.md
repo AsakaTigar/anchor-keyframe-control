@@ -31,8 +31,14 @@ python scripts/simulate_guard_coverage.py --code . --sources 12 --output guard_n
 
 The frozen output is in
 [`guard_twelve_source_simulation.json`](guard_twelve_source_simulation.json).
-The 12-source result covers only this particular distribution and effect size;
-it does not establish the guard's coverage for video data or other distributions.
+With the same normal standard deviation but mean 0.001, closer to the zero
+margin, the 12-source check instead passed 337/5,000 trials (6.74%; Wilson
+95% Monte Carlo interval 6.08–7.47%). The true mean is still above the margin.
+The first 100 bounds matched the scalar code within 2.8e-17. To reproduce it,
+add `--mean 0.001` and use a new output filename. Its result is recorded in
+[`guard_twelve_source_near_boundary.json`](guard_twelve_source_near_boundary.json).
+Both 12-source checks use synthetic normal data; they do not establish the
+guard's coverage for video data or other distributions.
 
 This is a synthetic calibration check, not an estimate of the failure rate
 on video data. It shows that a three-source guard outcome should be treated as

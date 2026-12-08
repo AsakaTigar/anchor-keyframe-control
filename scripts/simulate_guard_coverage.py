@@ -1,6 +1,7 @@
 """Check source-level BCa guard coverage under one synthetic normal model."""
 import argparse
 import json
+import math
 from pathlib import Path
 import sys
 
@@ -12,14 +13,18 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--code', type=Path, required=True)
     parser.add_argument('--sources', type=int, required=True)
+    parser.add_argument('--mean', type=float, default=0.01,
+                        help='true mean of candidate-minus-native differences')
     parser.add_argument('--output', type=Path, required=True)
     args = parser.parse_args()
     assert args.sources >= 3 and not args.output.exists()
+    if not math.isfinite(args.mean) or args.mean <= 0:
+        parser.error('--mean must be finite and positive for false-pass counting')
     sys.path.insert(0, str(args.code.resolve()))
     from anchor.bootstrap import bca_upper_bound
 
     n, trials, resamples = args.sources, 5000, 10000
-    samples = np.random.default_rng(20261208).normal(0.01, 0.1, size=(trials, n))
+    samples = np.random.default_rng(20261208).normal(args.mean, 0.1, size=(trials, n))
     indices = np.random.default_rng(2027).integers(0, n, size=(resamples, n))
     bounds = []
     for start in range(0, trials, 20):
@@ -48,7 +53,7 @@ def main():
     z = norm.ppf(0.975)
     center = (rate+z*z/(2*trials))/(1+z*z/trials)
     radius = z*np.sqrt(rate*(1-rate)/trials+z*z/(4*trials*trials))/(1+z*z/trials)
-    result = {'setting': 'IID N(0.01,0.1^2) candidate-minus-native differences',
+    result = {'setting': f'IID N({args.mean:g},0.1^2) candidate-minus-native differences',
               'sources': n, 'trials': trials, 'bootstrap_resamples': resamples,
               'simulation_seed': 20261208, 'bootstrap_seed': 2027, 'false_passes': failures,
               'false_pass_rate': rate, 'wilson_95_interval': [float(center-radius), float(center+radius)],
