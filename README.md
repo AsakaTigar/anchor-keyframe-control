@@ -14,11 +14,11 @@ be re-implementable from the paper alone:
 
 | component | module | paper reference |
 |---|---|---|
-| signed paired probe (Rademacher, ridge + 2nd-difference) | `anchor/probe.py` | Stage 1, Eq. (2) |
-| source-level BCa bootstrap | `anchor/bootstrap.py` | §III-B, Stage 2/3 |
-| four-way classifier (Wall / Persistent / Droppable / Uncertain) | `anchor/classify.py` | Eq. (3) |
-| target-domain non-inferiority guard | `anchor/guard.py` | Eq. (6) |
-| candidate schedules (native, skip-K, log-SNR sigmoid) | `anchor/candidates.py` | Eq. (4), Prop. 3 |
+| signed paired probe (Rademacher, ridge + 2nd-difference) | `anchor/probe.py` | Stage 1, Eq. (4) |
+| source-level BCa bootstrap | `anchor/bootstrap.py` | §IV, Stage 2/3 |
+| four-way classifier (Wall / Persistent / Droppable / Uncertain) | `anchor/classify.py` | Eq. (6) |
+| target-domain non-inferiority guard | `anchor/guard.py` | Eq. (8) |
+| candidate schedules (native, skip-K, log-SNR sigmoid) | `anchor/candidates.py` | §IV-C |
 | metrics (anchor LPIPS, temporal consistency, leakage) | `anchor/metrics.py` | §V |
 | backbone adapters (no weights shipped) | `anchor/backbones/` | §III-A |
 
@@ -76,12 +76,11 @@ python scripts/run_probe.py --backbone cogvideox --sources 5 --m 24 \
 The CogVideoX wrapper scales the native condition channels per denoising
 step: CogVideoX I2V concatenates the encoded anchor latents to the noisy
 latents along the channel axis, and the wrapper multiplies that
-condition half by `gamma_s` for the current step. `gamma == 1` leaves the
-native pipeline bit-identical; `gamma == 0` removes the condition
-(zero-latent null path). This is a documented reimplementation of the
-interpolant in Eq. (1); bit-exact parity with the authors' original hook
-is not claimed — the released per-step γ vectors and run manifests are
-the reference for the reported numbers.
+condition half by `gamma_s` for the current step. In this legacy wrapper,
+`gamma == 1` leaves those channels unscaled; `gamma == 0` removes them.
+This documents the first-frame interpolant in Eq. (1), not a claim of
+bit-exact parity for every model configuration. The corrected interior
+experiment uses the separate runner below.
 
 ## Interior-keyframe experiment
 
